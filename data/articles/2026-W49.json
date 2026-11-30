@@ -1,0 +1,888 @@
+{
+ "id": "2026-W49",
+ "title": "La semaine du 24 novembre au 30 novembre",
+ "published": "2026-11-30T17:13:27+00:00",
+ "period": {
+  "from": "2026-11-24",
+  "to": "2026-11-30",
+  "days": 7
+ },
+ "editorial": null,
+ "summary": "plus forte montée : +13 places en Fournitures de bureau",
+ "sections": [
+  {
+   "type": "climbers",
+   "market": "FR",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 30 novembre comparé à celui du 24 novembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B0FMJCJ2P5",
+     "title": "Lot De 4 Stylo à Bille Effacable Noel 2026, Stylo Effacables ThèMe De NoëL Mignon, Stylos à Encre Gel EffaçAbles Noel 2025, Pour Enfants, éTudiants, éCole, Bureau",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71ATAnxZjkL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FMJCJ2P5",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 240,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 10,
+     "rank_before": 23,
+     "change": 13
+    },
+    {
+     "id": "B0D6Z2JFNF",
+     "title": "COMFEE' TD602E-W Lave-vaisselle Compact, 6 Couverts, 6 Programmes, Blanc | Écran LED, Démarrage Différé, Niveau Sonore 47 dB, Consommation d'eau réduite et économie d'énergie",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/51gAj9TzCkL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0D6Z2JFNF",
+     "price": 157.49,
+     "rating": 4.0,
+     "reviews": 759,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 13,
+     "rank_before": 26,
+     "change": 13
+    },
+    {
+     "id": "B07SJ21JC8",
+     "title": "Care + Protect Filtre Hotte Aspirante 2in1 Anti-Graisse et Anti-Odeur | Filtre Hotte Cuisine Universel 47x57cm Découpable, Absorption 450 g/m², Auto-Extinguible, Gris et Noir, Facile à Installer",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71+1fVDAf-L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B07SJ21JC8",
+     "price": 8.75,
+     "rating": 4.6,
+     "reviews": 2619,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 18,
+     "rank_before": 28,
+     "change": 10
+    },
+    {
+     "id": "B0757Q314Q",
+     "title": "STABILO - Surligneur - BOSS ORIGINAL | Set de bureau de 15",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71rEI+5QclL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0757Q314Q",
+     "price": 8.51,
+     "rating": 4.8,
+     "reviews": 22839,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 12,
+     "rank_before": 21,
+     "change": 9
+    },
+    {
+     "id": "B09F5WZ5FF",
+     "title": "Bloc 4 Prises 16A+T+ Interrupteur Blanc",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/31bBIbnz6dL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B09F5WZ5FF",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 898,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 17,
+     "rank_before": 26,
+     "change": 9
+    },
+    {
+     "id": "B0FXL8WZQN",
+     "title": "Plaud Note Pro, Appareil de Prise de Notes IA Professionnel, Noir | Enregistreur Vocal IA pour Professionnels : Enregistré, Compris, Terminé. 4 microphones MEMS, Double Mode, Desktop Gratuit",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71U9RcrfO8L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FXL8WZQN",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 5291,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 23,
+     "rank_before": 30,
+     "change": 7
+    },
+    {
+     "id": "B0FWJMPHNV",
+     "title": "SONOFF S60ZBTPF Prise Intelligente Zigbee à relais, Blanc/Gris, Contrôle à Distance, Suivi Énergétique, Programmation, Protection contre les Surcharges, Répéteur, eWeLink, Hub Requis, 4 pièces",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61a9aZvQ-pL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FWJMPHNV",
+     "price": 33.32,
+     "rating": 4.4,
+     "reviews": 1367,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 3,
+     "rank_before": 9,
+     "change": 6
+    },
+    {
+     "id": "B0DSW7R4VN",
+     "title": "WOLFBOX MF50 Soufflette à Air Comprimé, Souffleur PC 110 000 tr/min | 3 vitesses réglables, dépoussiérant haute puissance, pour PC, clavier, voiture, maison",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/713BEhBxXWL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DSW7R4VN",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 17343,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 14,
+     "rank_before": 20,
+     "change": 6
+    },
+    {
+     "id": "B007H37B32",
+     "title": "T'nB - Bombe Air Sec Nettoyage PC 200 mL, Soufflette Air Comprimé | Aérosol Dépoussiérant, Idéal pour le Matériel Informatique, Butane",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61fgsGheNOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B007H37B32",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 4392,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 21,
+     "rank_before": 27,
+     "change": 6
+    },
+    {
+     "id": "B0DG8RJ766",
+     "title": "Bosch HQG572BB3F Série 4 - Four encastrableajout vapeur, Pyrolyse, AirFry | Noir, HotAir 3D, Lèchefrite AirFry, Hotair steam, 10 recettes automatiques, Commande tactile LED",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71iNVGD+IJL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DG8RJ766",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 95,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 7,
+     "rank_before": 12,
+     "change": 5
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "FR",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0BXNCGXCD",
+     "title": "BoxLegend Filet à Linge Machine à Laver - Lot de 11 Sacs pour Sous-Vêtements Délicats, Lingerie et Chaussettes",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81KTwjJGXOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0BXNCGXCD",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 12201,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0D78Y2D4M",
+     "title": "Endxedio Doggy Disc Ball, balle à disque pour chien avec lumières, jouet portable pour animaux de compagnie soucoupe volante, Doggy Disc Ball créatif Stomp Magic Balls",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71RYGlq24IL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0D78Y2D4M",
+     "price": null,
+     "rating": 2.9,
+     "reviews": 2,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B0HGQQQV5T",
+     "title": "CANDY Sèche-linge Pompe à Chaleur Hublot 8kg ProDry 300 GDL 8N1-S | Pompe À Chaleur 8kg, 62 dB(A), Classe Énergétique E, 15 Programmes, Anti-froissage, Départ Différé 1-24h",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/719UZ2zC-UL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HGQQQV5T",
+     "price": null,
+     "rating": 5.0,
+     "reviews": 3,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 14,
+     "best_rank": 11
+    },
+    {
+     "id": "B0H9RW5QTP",
+     "title": "SONGMICS Mini Frigo, Réfrigérateur Portable Chaud et Froid, 4L | Silencieux 25 dB, 28 x 20,5 x 29,5 cm, 12V/230V pour Chambre et Voiture, Aluminium et ABS, Noir, ERF001B101",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71R8ZANPCGL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0H9RW5QTP",
+     "price": null,
+     "rating": 4.0,
+     "reviews": 54,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 12,
+     "best_rank": 12
+    },
+    {
+     "id": "B0CSG84RWR",
+     "title": "Lot de 50 enveloppes matelassées pour envoi, enveloppes à bulles, couleur kraft, différentes tailles, enveloppes d'expédition à bulles m-office (100 x 165 mm, 50 unités)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/710WTGmSOXL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CSG84RWR",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 1094,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 15,
+     "best_rank": 12
+    },
+    {
+     "id": "B0CNTBPNB7",
+     "title": "Sheba Sauce Collection Sélection aux Poissons pour Chat 40 x 85g",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71afN1uqWaL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CNTBPNB7",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 1558,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 26,
+     "best_rank": 12
+    },
+    {
+     "id": "B0D6Z2JFNF",
+     "title": "COMFEE' TD602E-W Lave-vaisselle Compact, 6 Couverts, 6 Programmes, Blanc | Écran LED, Démarrage Différé, Niveau Sonore 47 dB, Consommation d'eau réduite et économie d'énergie",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/51gAj9TzCkL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0D6Z2JFNF",
+     "price": 157.49,
+     "rating": 4.0,
+     "reviews": 759,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 13,
+     "best_rank": 13
+    },
+    {
+     "id": "B08XTMNMMZ",
+     "title": "Feandrea Arbre à Chat, Hauteur 143 cm, Taille M, Multi-niveaux | Tour de Jeux pour Chats, avec 4 Poteaux à Griffer, 2 Plateformes, 1 Niche, 1 Hamac, 2 Pompons, en Tissu Peluche PCT161W01",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71rmdPmFpuL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08XTMNMMZ",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 14276,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 13,
+     "best_rank": 13
+    },
+    {
+     "id": "B00EADZK8U",
+     "title": "CLEOPATRE – Vernis Glassificateur de Protection 100g - Transparent Brillant et Incolore - Sans Solvant - Tous Supports - Fabrication Française",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61YYv6TdDeL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B00EADZK8U",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 1108,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 19,
+     "best_rank": 14
+    },
+    {
+     "id": "B0C5X1SLR8",
+     "title": "oneisall 3.5L Distributeur Croquettes Chat Automatique WiFi 2,4 GHz, Noir | Distributeur de Nourriture avec APP, Gamelle Automatique pour Chat/Chiens, Mangeoire Programmable, 1-10 Repas/Jour, Bol Inox",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61GYntO9O4L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0C5X1SLR8",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 2048,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 16,
+     "best_rank": 16
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "FR",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "vigilance forte inondations",
+     "traffic": 50000,
+     "traffic_label": "50000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "bruay-la-buissière",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-11-30"
+    },
+    {
+     "title": "tf1",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-27"
+    },
+    {
+     "title": "bally bagayoko",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-27"
+    },
+    {
+     "title": "karl dickson",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-28"
+    },
+    {
+     "title": "détournement de fonds",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "hambourg – bayern",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-11-28"
+    },
+    {
+     "title": "rennes",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "elizabeth chai vasarhelyi",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "severe rain flood warning",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "type": "climbers",
+   "market": "US",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 30 novembre comparé à celui du 24 novembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B0DHT5XZR1",
+     "title": "Callaway Golf Supersoft Golf Balls",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71Lkb3jAQnL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DHT5XZR1",
+     "price": 22.5,
+     "rating": 4.8,
+     "reviews": 8437,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 8,
+     "rank_before": 29,
+     "change": 21
+    },
+    {
+     "id": "B09RTVD1GF",
+     "title": "Energizer AA Batteries Alkaline Power, 32 Count Alkaline Double A Battery Pack",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81AX1sbArxL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B09RTVD1GF",
+     "price": 12.48,
+     "rating": 4.8,
+     "reviews": 81966,
+     "market": "US",
+     "category": "sante",
+     "rank_now": 2,
+     "rank_before": 21,
+     "change": 19
+    },
+    {
+     "id": "B00K5CN73A",
+     "title": "Nike Unisex Adult Everyday Cushioned Training Crew Socks (6-Packs) | Mens and Womens",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71QD1xKKNuL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00K5CN73A",
+     "price": 18.99,
+     "rating": 4.6,
+     "reviews": 26167,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 9,
+     "rank_before": 27,
+     "change": 18
+    },
+    {
+     "id": "B07JBJWP2W",
+     "title": "Frigidaire 26 Lbs per Day Portable Compact Maker, Ice Making Machine, Stainless, Medium",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71FAIRY9cWL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07JBJWP2W",
+     "price": 76.49,
+     "rating": 4.3,
+     "reviews": 11402,
+     "market": "US",
+     "category": "electromenager",
+     "rank_now": 10,
+     "rank_before": 27,
+     "change": 17
+    },
+    {
+     "id": "B0BZ8MB4KM",
+     "title": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball - Christmas Gift for Boxers, All Ages - Stocking Stuffer",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/6168dfLpdnL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0BZ8MB4KM",
+     "price": 23.99,
+     "rating": 4.0,
+     "reviews": 12652,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 13,
+     "rank_before": 30,
+     "change": 17
+    },
+    {
+     "id": "B015TKUPIC",
+     "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck, Motorcycle, SUV, Boat, ATV, RV, up to 6.0L Gas & 3.0L Diesel",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71hJgp07X1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B015TKUPIC",
+     "price": 79.96,
+     "rating": 4.6,
+     "reviews": 131039,
+     "market": "US",
+     "category": "auto",
+     "rank_now": 1,
+     "rank_before": 17,
+     "change": 16
+    },
+    {
+     "id": "B0GX4T18J1",
+     "title": "FAOGO 990,000 RPM Cordless Leaf Blower with 2 Batteries & Charger - Electric Handheld Blower, Lightweight, Double Run Time for Lawn, Yard, Patio, Garden Cleaning Green 1",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71ced3J5uHL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0GX4T18J1",
+     "price": 56.99,
+     "rating": 4.7,
+     "reviews": 865,
+     "market": "US",
+     "category": "jardin",
+     "rank_now": 8,
+     "rank_before": 24,
+     "change": 16
+    },
+    {
+     "id": "B00AHAWWO0",
+     "title": "Crest Teeth Whitening Strips, Crest 3D Whitestrips Professional Effects, Enamel Safe Teeth Whitening Kit, 22 Treatments (44 Strips), Professional-Level Whitening, 19 Levels Whiter",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71JH8MLN5vL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00AHAWWO0",
+     "price": 29.99,
+     "rating": 4.6,
+     "reviews": 107673,
+     "market": "US",
+     "category": "sante",
+     "rank_now": 10,
+     "rank_before": 26,
+     "change": 16
+    },
+    {
+     "id": "B0DXM9Y8J1",
+     "title": "Ring Indoor Cam 2K (newest model), Home and business security, White",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51WG7mi3h-L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DXM9Y8J1",
+     "price": 24.99,
+     "rating": 4.6,
+     "reviews": 4727,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 11,
+     "rank_before": 26,
+     "change": 15
+    },
+    {
+     "id": "B01N9SPQHQ",
+     "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all skin types. Oil free and fragrance free.",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51SXpf82R2L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01N9SPQHQ",
+     "price": 17.49,
+     "rating": 4.6,
+     "reviews": 53140,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 11,
+     "rank_before": 25,
+     "change": 14
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "US",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0H4X1SBC7",
+     "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0H4X1SBC7",
+     "price": 26.99,
+     "rating": 4.6,
+     "reviews": 21653,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B00JUM3Y16",
+     "title": "Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81RjGQFNFgL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00JUM3Y16",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 173345,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0F1J12R6N",
+     "title": "XBOX Wireless Gaming Controller | Shock Blue | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, USB-C, Play across Console & PC & Cloud Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61RiSsDfveL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0F1J12R6N",
+     "price": 49.0,
+     "rating": 4.7,
+     "reviews": 2090,
+     "market": "US",
+     "category": "jeux-video",
+     "rank_now": 2,
+     "best_rank": 2
+    },
+    {
+     "id": "B0DC8ZMR1P",
+     "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/6103YGqRMjL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DC8ZMR1P",
+     "price": 99.99,
+     "rating": 4.2,
+     "reviews": 9657,
+     "market": "US",
+     "category": "animaux",
+     "rank_now": 2,
+     "best_rank": 2
+    },
+    {
+     "id": "B01L8JJLLK",
+     "title": "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71ukKld6F1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01L8JJLLK",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 142991,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 3,
+     "best_rank": 2
+    },
+    {
+     "id": "B0FLB3D1M9",
+     "title": "Amazon Kids Tablet 8 (newest model), Ages 6-12, Includes books, apps and videos for STEM and hobbies; add popular school apps to support homework; with Aquatic slim hard case",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51EjB20KWVL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FLB3D1M9",
+     "price": 129.99,
+     "rating": 3.1,
+     "reviews": 29,
+     "market": "US",
+     "category": "informatique",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0DGHBV6XS",
+     "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Pink Sand | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51cbxXRrunL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DGHBV6XS",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 7506,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0GK4Q47Z8",
+     "title": "The Honest Company Baby Wipes, Geo Mood + Fragrance-Free, 1152 Count | Baby Wipes, 1152 Ct. Hypoallergenic, Fragrance-Free, Plant-Based, Dermatologist Tested, Compostable. For Sensitive Skin.",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81Rew1ahkRL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0GK4Q47Z8",
+     "price": 45.49,
+     "rating": 4.8,
+     "reviews": 56669,
+     "market": "US",
+     "category": "bebe",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0GCC2JV65",
+     "title": "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging | NAD, EGF Peptide & Collagen - Wrinkle Appearance, Elasticity & Pore Care for Neck & Face, Korean Skincare, 1.01 fl.oz",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61cVc9aspcL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0GCC2JV65",
+     "price": 14.9,
+     "rating": 4.6,
+     "reviews": 5943,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 21,
+     "best_rank": 3
+    },
+    {
+     "id": "B0BCCZX7B7",
+     "title": "LG LT1000P2 6-Month / 200 Gallon Refrigerator Replacement Water Filter, Reduces Chlorine, 2 Count (Pack of 1), White.",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71YhqtKHxxL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0BCCZX7B7",
+     "price": 74.99,
+     "rating": 4.7,
+     "reviews": 36566,
+     "market": "US",
+     "category": "electromenager",
+     "rank_now": 4,
+     "best_rank": 4
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "market": "US",
+   "title": "Indéboulonnables",
+   "intro": "N° 1 de leur catégorie chacun des 7 jours relevés.",
+   "items": [
+    {
+     "id": "B09V7Z4TJG",
+     "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid, 0.45% BHA Salicylic Acid - For All, Korean Skin Care, 70 Pads, 1 Pack",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71Mcspt-6AL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B09V7Z4TJG",
+     "price": 13.23,
+     "rating": 4.6,
+     "reviews": 37821,
+     "market": "US",
+     "category": "beaute",
+     "days": 7
+    },
+    {
+     "id": "B00NTCH52W",
+     "title": "Amazon Basics 20-Pack AA Alkaline Batteries, 1.5 Volt, 10-Year Leak-Free Shelf Life, for Everyday and Household Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81x9-Q9qLfL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00NTCH52W",
+     "price": 9.99,
+     "rating": 4.7,
+     "reviews": 964648,
+     "market": "US",
+     "category": "sante",
+     "days": 7
+    },
+    {
+     "id": "B0FY6Y9WZT",
+     "title": "PlayStation DualSense™ Wireless Controller – Midnight Black - For PS5, PC, MAC & Mobile",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61GNEp3auhL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FY6Y9WZT",
+     "price": 54.0,
+     "rating": 4.7,
+     "reviews": 52476,
+     "market": "US",
+     "category": "jeux-video",
+     "days": 7
+    },
+    {
+     "id": "B010OVZO64",
+     "title": "Pampers Swaddlers Diapers, Size 5 (20-37 lbs), 132 Count, Fragrance Free, Hypoallergenic, Absorbent, Pediatrician Recommended, Skin Safe (Packaging May Vary)",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81FE7T2r4wL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B010OVZO64",
+     "price": 49.77,
+     "rating": 4.8,
+     "reviews": 130242,
+     "market": "US",
+     "category": "bebe",
+     "days": 7
+    },
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282346,
+     "market": "US",
+     "category": "bricolage",
+     "days": 7
+    },
+    {
+     "id": "B01FV0F8H8",
+     "title": "Amazon Basics Multipurpose Copy Printer Paper, 8.5 x 11 Inches, 20 lb, 92 Bright, White, 1 Ream (500 Sheets), Jam-Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61nnrxtz6QL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01FV0F8H8",
+     "price": 6.97,
+     "rating": 4.8,
+     "reviews": 233635,
+     "market": "US",
+     "category": "bureau",
+     "days": 7
+    }
+   ]
+  },
+  {
+   "type": "shopify",
+   "market": "US",
+   "title": "Entrées dans les boutiques",
+   "intro": "Produits arrivés cette semaine dans le top 12 « meilleures ventes » des boutiques suivies.",
+   "items": [
+    {
+     "id": "kith.com/khla270215-906",
+     "title": "Disney | Kith Kids Fantasia Lunch Box - Multi",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA270215-906-Detail.jpg?v=1794855985",
+     "url": "https://kith.com/products/khla270215-906",
+     "price": 45.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 2,
+     "store": "Kith"
+    },
+    {
+     "id": "www.cozyearth.com/bubble-cuddle-blanket",
+     "title": "Bubble Cuddle Blanket",
+     "image": "https://cdn.shopify.com/s/files/1/2114/3697/files/251010_BubbleCuddleBlanket_Creme_Silo_1595_large_9df64352-28b5-467e-9540-2a1ea1e5a09a.jpg?v=1770912757",
+     "url": "https://www.cozyearth.com/products/bubble-cuddle-blanket",
+     "price": 238.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 3,
+     "store": "Cozy Earth"
+    },
+    {
+     "id": "www.cozyearth.com/womens-cityscape-hoodie-sweatpant-set",
+     "title": "Women's Cityscape Hoodie & Sweatpant Set",
+     "image": "https://cdn.shopify.com/s/files/1/2114/3697/files/Womens_Cityscape_Hoodie_Sweatpant_Set_Espresso_1.jpg?v=1793157242",
+     "url": "https://www.cozyearth.com/products/womens-cityscape-hoodie-sweatpant-set",
+     "price": 254.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 4,
+     "store": "Cozy Earth"
+    },
+    {
+     "id": "ridge.com/magnetic-power-bank-matte-black",
+     "title": "Ridge Power Bank - 10k mAh - Matte Black",
+     "image": "https://cdn.shopify.com/s/files/1/0613/6213/files/MagneticPowerbank-Black-RenderFront_8eaa23d3-50ef-41e8-89a8-71b9d43a6ca0.jpg?v=1784334658",
+     "url": "https://ridge.com/products/magnetic-power-bank-matte-black",
+     "price": 79.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 11,
+     "store": "Ridge"
+    },
+    {
+     "id": "kith.com/khm050484-001",
+     "title": "Kith Classic Beanie - Black",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHM050484-001-Front_6bdf360b-ce72-4e62-92d8-866ca5b69a0b.jpg?v=1747257418",
+     "url": "https://kith.com/products/khm050484-001",
+     "price": 50.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 12,
+     "store": "Kith"
+    },
+    {
+     "id": "www.ugmonk.com/analog-complete-kit",
+     "title": "The Analog Bundle (Walnut)",
+     "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/analog-case-bundle-new.jpg?v=1795558212",
+     "url": "https://www.ugmonk.com/products/analog-complete-kit",
+     "price": 179.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "bureau",
+     "rank_now": 12,
+     "store": "Ugmonk"
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "US",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "november beaver moon supermoon",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-11-25"
+    },
+    {
+     "title": "hackers breach air force",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-27"
+    },
+    {
+     "title": "hunting",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-27"
+    },
+    {
+     "title": "pga tour",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-27"
+    },
+    {
+     "title": "john stamos",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-11-28"
+    },
+    {
+     "title": "nasdaq today",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "man utd vs brentford",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-11-28"
+    },
+    {
+     "title": "freddy peralta",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "kris bubic",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-11-24"
+    },
+    {
+     "title": "pakistan a vs nepal national cricket team standings",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-11-24"
+    }
+   ]
+  }
+ ]
+}
