@@ -1,0 +1,847 @@
+{
+ "id": "2026-W50",
+ "title": "La semaine du 1er décembre au 7 décembre",
+ "published": "2026-12-07T17:16:31+00:00",
+ "period": {
+  "from": "2026-12-01",
+  "to": "2026-12-07",
+  "days": 6
+ },
+ "editorial": null,
+ "summary": "plus forte montée : +18 places en Épicerie · Hp occupe 5 des 10 premières places en Informatique (FR)",
+ "sections": [
+  {
+   "type": "climbers",
+   "market": "FR",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 7 décembre comparé à celui du 1er décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B09YXTTXXC",
+     "title": "Handy Bag - Sacs poubelle à poignées coulissantes Résistant 30L x 15 sacs | Ultra Protection : trame et film triple épaisseur - Fond anti-fuite - Étanchéité maximale - 100% plastique recyclé",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71nGyclIXvL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B09YXTTXXC",
+     "price": 1.78,
+     "rating": 4.7,
+     "reviews": 2489,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 8,
+     "rank_before": 26,
+     "change": 18
+    },
+    {
+     "id": "B0DK3WY5KP",
+     "title": "FM London Lot de 3/5 T-Shirts Homme 100% Coton, Vêtements Homme Ajustés",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/51GPoqiuBSL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DK3WY5KP",
+     "price": 15.24,
+     "rating": 4.5,
+     "reviews": 15860,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 8,
+     "rank_before": 23,
+     "change": 15
+    },
+    {
+     "id": "B0GLQFZTVW",
+     "title": "HP 302/304 Noir, cartouche d’encre authentique | Compatible avec HP DeskJet 1110, 2130, 3630, ENVY 4520, OfficeJet 3830, 4650, 5220, 5230, jusqu’à 120 pages (B7RT7AE)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71Une8WI89L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0GLQFZTVW",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 967,
+     "market": "FR",
+     "category": "informatique",
+     "rank_now": 9,
+     "rank_before": 24,
+     "change": 15
+    },
+    {
+     "id": "B0DSPWD3RP",
+     "title": "Playstation Sony, Lecteur à Distance Portal 5, Écran LCD Full HD de 8\", Jeux en Streaming via Wi-Fi, Retour Haptique & Gâchettes Adaptatives, Couleur : Noir",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/4100cIJ4l-L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DSPWD3RP",
+     "price": 207.5,
+     "rating": 4.4,
+     "reviews": 5130,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 12,
+     "rank_before": 27,
+     "change": 15
+    },
+    {
+     "id": "B0FM4GHCJD",
+     "title": "trueWOD Chaussettes Running Homme Femme Trail Course a Pied Sport Socks Fun | Anti Ampoule Sans Coutures Respirantes Compression Chaussette Crossfit Cyclisme Courir Padel Accessoire Idee Cadeau Running",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/818lNA-07iL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FM4GHCJD",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 439,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 14,
+     "rank_before": 29,
+     "change": 15
+    },
+    {
+     "id": "B0GZW5D8YF",
+     "title": "Grand Theft Auto VI - PlayStation 5",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81Sd2IhEG-L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0GZW5D8YF",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 763,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 1,
+     "rank_before": 15,
+     "change": 14
+    },
+    {
+     "id": "B07MLFBJG3",
+     "title": "Amazon Basics Lot de 40 piles alcalines industrielles AA, 1,5 V, durée de conservation de 5 ans",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71CVm-OZgoL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B07MLFBJG3",
+     "price": 9.06,
+     "rating": 4.6,
+     "reviews": 90184,
+     "market": "FR",
+     "category": "high-tech",
+     "rank_now": 10,
+     "rank_before": 24,
+     "change": 14
+    },
+    {
+     "id": "B0BKG5MR56",
+     "title": "by Amazon Capsules de café Espresso Intenso compatibles Nespresso, Torréfaction Foncée, 100 unité (2 lot de 50) - Certifié Rainforest Alliance",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/611f1D--pOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0BKG5MR56",
+     "price": null,
+     "rating": 4.2,
+     "reviews": 1818,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 14,
+     "rank_before": 28,
+     "change": 14
+    },
+    {
+     "id": "B0BW4F4881",
+     "title": "PURIVITA® Nettoyant Sol Concentré Robot Laveur, Fraîcheur, 1L | Sans traces, séchage rapide et économique, aussi pour aspirateurs laveurs et aspirateurs eau et poussière",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71Haj2te6ML._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0BW4F4881",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 11619,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 5,
+     "rank_before": 18,
+     "change": 13
+    },
+    {
+     "id": "B08CXFH3FV",
+     "title": "QINCAO Boxer Homme Coton Peigné Lot de 6 Ultra Doux Confort Coupe Ajustée | Calecon Homme Coton Peigné, sans Étiquette, Taille Élastique Large, Seconde Peau, Respirant, Usage Quotidien",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/813T5SmhQcL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08CXFH3FV",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 48463,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 12,
+     "rank_before": 25,
+     "change": 13
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "FR",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0DK36J58D",
+     "title": "VEGETALIUS - Kit complet de 6 Bonsai avec graines & accessoires - Fabriqué en France - Idée coffret cadeau original pour femme & homme pour votre intérieur ou jardin ! Idéal pour Noël ou Secret Santa",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71PKmGKiN8L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DK36J58D",
+     "price": null,
+     "rating": 3.9,
+     "reviews": 571,
+     "market": "FR",
+     "category": "jardin",
+     "rank_now": 2,
+     "best_rank": 2
+    },
+    {
+     "id": "B0CSDVH34J",
+     "title": "SNOWGO - Jeu de 2 Chaussettes à Neige Textile - Taille XS à XXL - Homologué 16662-1 Europe - Compatibles véhicules 4x4, Électriques, camionnettes et véhicules Utilitaires <3,5T. (M)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71SbJn8+27L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CSDVH34J",
+     "price": 21.72,
+     "rating": 4.6,
+     "reviews": 442,
+     "market": "FR",
+     "category": "auto",
+     "rank_now": 2,
+     "best_rank": 2
+    },
+    {
+     "id": "B09T3WL2RY",
+     "title": "resqme Porte-Clés Sécurité Voiture, Brise-Vitre et Coupe-Ceinture, Marteau d’Urgence, Fabriqué aux États-Unis, Lot de 3, Jaune",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/41zwNCA12yL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B09T3WL2RY",
+     "price": 17.72,
+     "rating": 4.7,
+     "reviews": 1822,
+     "market": "FR",
+     "category": "auto",
+     "rank_now": 4,
+     "best_rank": 3
+    },
+    {
+     "id": "B0H7K68SQ6",
+     "title": "EA SPORTS FC 27 Edition Standard Nintendo Switch 2|Disque I Jeu Vidéo |Français",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81Sbo5pXFQL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0H7K68SQ6",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 47,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 9,
+     "best_rank": 3
+    },
+    {
+     "id": "B0C5YKT3HL",
+     "title": "Levi's Jean Slim 511 pour Homme",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61WIR5Ak94L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0C5YKT3HL",
+     "price": null,
+     "rating": 4.1,
+     "reviews": 19080,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B082VSR96T",
+     "title": "LOVE & GREEN - Gel Lavant Corps/Cheveux Bio - Fabriqué en France",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/41cdz5jVkYL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B082VSR96T",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 1263,
+     "market": "FR",
+     "category": "bebe",
+     "rank_now": 5,
+     "best_rank": 5
+    },
+    {
+     "id": "B00CALQB1E",
+     "title": "LEGO Botanicals Les fleurs de prunier 10369 | Set de plante artificielle pour adulte, décoration DIY, activité manuelle, idée cadeau pour femme ou homme, 327 pièces",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61sC9pL6ocL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B00CALQB1E",
+     "price": 18.32,
+     "rating": 4.8,
+     "reviews": 20185,
+     "market": "FR",
+     "category": "jouets",
+     "rank_now": 10,
+     "best_rank": 5
+    },
+    {
+     "id": "B0DH1MKVQV",
+     "title": "Lexar D40E Double Clé USB 3.2 Type-C , USB-A/C, 128 Go, Champagne Argent | clé USB-C Flash Drive Matériau métallique Pivotant Conception Clé USB, Compatible avec l'iPhone 17",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/5170woTzckL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DH1MKVQV",
+     "price": null,
+     "rating": 4.4,
+     "reviews": 12844,
+     "market": "FR",
+     "category": "informatique",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B0FF5FGJ3H",
+     "title": "PROALLER Couverture Chauffante 160x130 CM, Flanelle Polaire Sherpa Lavable en Machine, Minuterie 9h et 10 Réglages de Chaleur, Couverture Chauffante 2 Places pour Canapé-Lit De，Gris",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81Xcun5WHJL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FF5FGJ3H",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 4444,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B000Z971W6",
+     "title": "Salus Floradix Fer+Plantes Formule Liquide Réduit la Fatigue 500 ml",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71xccJvz1LL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B000Z971W6",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 16148,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 7,
+     "best_rank": 7
+    }
+   ]
+  },
+  {
+   "type": "rush",
+   "market": "FR",
+   "title": "Ruées",
+   "intro": "Catégories dont au moins 5 des 10 premières places reviennent au même nom.",
+   "items": [
+    {
+     "id": "B08T1HR5CS",
+     "title": "HP 305 2-Pack Tri-Color/Black Original Ink Cartridge | Compatible avec la gamme DeskJet 2700, 4100, Envy 6020, 6030, 6420, 6430, 120 pages (6ZD17AE)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71rqY5IE0zL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08T1HR5CS",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 87449,
+     "market": "FR",
+     "category": "informatique",
+     "brand": "hp",
+     "share": 5,
+     "of": 10
+    },
+    {
+     "id": "B0DHSBBV6R",
+     "title": "LEGO Speed Champions Voiture F1 Ferrari SF-24 - 77242 | Jouet pour garçon ou fille dès 10 ans, véhicule de course, minifigurine collector de pilote de F1, idée cadeau, 275 pièces",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71SJzfPx9FL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DHSBBV6R",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 24690,
+     "market": "FR",
+     "category": "jouets",
+     "brand": "lego",
+     "share": 5,
+     "of": 10
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "FR",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "warren buffett",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-01"
+    },
+    {
+     "title": "f1",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-06"
+    },
+    {
+     "title": "ath. bilbao – real madrid",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-06"
+    },
+    {
+     "title": "teddy riner",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-01"
+    },
+    {
+     "title": "les écologistes",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-04"
+    },
+    {
+     "title": "lfi mathilde panot",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-04"
+    },
+    {
+     "title": "ligue 3",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-05"
+    },
+    {
+     "title": "tatiana silva",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "day": "2026-12-03"
+    },
+    {
+     "title": "loup",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "day": "2026-12-03"
+    },
+    {
+     "title": "dépistage",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "day": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "type": "climbers",
+   "market": "US",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 7 décembre comparé à celui du 1er décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B003AYKYIG",
+     "title": "Blueberries, 1 Pint",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71xSGViUzGL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B003AYKYIG",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 62851,
+     "market": "US",
+     "category": "epicerie",
+     "rank_now": 4,
+     "rank_before": 24,
+     "change": 20
+    },
+    {
+     "id": "B0FN4NH4K8",
+     "title": "Angel Soft Toilet Paper, 2-Ply, 18 Rolls | Long-lasting bath tissue with softness and strength, septic safe; household essentials bathroom toilet tissue for the home",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71XgUC2G6mL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FN4NH4K8",
+     "price": 12.77,
+     "rating": 4.8,
+     "reviews": 112788,
+     "market": "US",
+     "category": "sante",
+     "rank_now": 6,
+     "rank_before": 26,
+     "change": 20
+    },
+    {
+     "id": "B00U2VQZDS",
+     "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71JnbwZyFoL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00U2VQZDS",
+     "price": 9.97,
+     "rating": 4.8,
+     "reviews": 123486,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 7,
+     "rank_before": 27,
+     "change": 20
+    },
+    {
+     "id": "B0DJ1BVZGX",
+     "title": "Skrizcable 16/3 25 FT Outdoor Extension Cord Waterproof, Black Power Cord | Weatherproof & Flame Retardant, 25 Foot Appliance Extension Cord Outside for Lawn & Garden, 13A 1625W 16AWG SJTW, ETL Listed",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71DU0yh7o4L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DJ1BVZGX",
+     "price": 13.99,
+     "rating": 4.7,
+     "reviews": 7298,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 10,
+     "rank_before": 30,
+     "change": 20
+    },
+    {
+     "id": "B00D7H9LIA",
+     "title": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71rF-0jsK1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00D7H9LIA",
+     "price": 7.48,
+     "rating": 4.8,
+     "reviews": 20713,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 10,
+     "rank_before": 29,
+     "change": 19
+    },
+    {
+     "id": "B00GZKC6EW",
+     "title": "Valvoline Advanced Full Synthetic SAE 0W-20 Motor Oil 5 QT | Proven to maximize engine life, 40% stronger wear protection, 15% better deposit defense, up to 2.5X better heat protection",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71IUFthPkCL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00GZKC6EW",
+     "price": 33.97,
+     "rating": 4.8,
+     "reviews": 10713,
+     "market": "US",
+     "category": "auto",
+     "rank_now": 10,
+     "rank_before": 29,
+     "change": 19
+    },
+    {
+     "id": "B009FUF6DM",
+     "title": "Amazon Basics Microfiber Cleaning Cloths, Ultra Absorbent, Lint Free, Streak Free, Non-Abrasive, Reusable and Washable, 16\" x 12\", Blue/White/Yellow, Pack of 24",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81W3qAxQB8L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B009FUF6DM",
+     "price": 10.17,
+     "rating": 4.7,
+     "reviews": 89192,
+     "market": "US",
+     "category": "auto",
+     "rank_now": 11,
+     "rank_before": 30,
+     "change": 19
+    },
+    {
+     "id": "B0DQYR6X8R",
+     "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/8122NZZjJnL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DQYR6X8R",
+     "price": 6.97,
+     "rating": 4.8,
+     "reviews": 27709,
+     "market": "US",
+     "category": "sante",
+     "rank_now": 5,
+     "rank_before": 23,
+     "change": 18
+    },
+    {
+     "id": "B0CG9N76FG",
+     "title": "Pennington Classic In Shell Peanuts 5 pounds | Peanuts in Shell For Squirrels, Peanuts For Birds, 100% Whole; Use on Ground Near Feeders",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81dJ9fuKgNL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CG9N76FG",
+     "price": 13.97,
+     "rating": 4.7,
+     "reviews": 813,
+     "market": "US",
+     "category": "jardin",
+     "rank_now": 8,
+     "rank_before": 26,
+     "change": 18
+    },
+    {
+     "id": "B0054LHI5A",
+     "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Lip Moisturizer with Beeswax, Tint-Free, 100 Percent Natural Origin Conditioning Treatment, Easy to Take Anywhere",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81Ve-s0I-5L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0054LHI5A",
+     "price": 10.16,
+     "rating": 4.8,
+     "reviews": 122531,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 12,
+     "rank_before": 29,
+     "change": 17
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "US",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0CQVWW5QK",
+     "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51rnEI9emNL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CQVWW5QK",
+     "price": 23.99,
+     "rating": 4.6,
+     "reviews": 22311,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0DR9GN2PM",
+     "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Angel Food Cake | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51uA1LV5hpL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DR9GN2PM",
+     "price": 29.99,
+     "rating": 4.6,
+     "reviews": 149871,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B01NASH63G",
+     "title": "The Honest Company Multi-Use Baby Wipes, Geo Mood, Unscented, 576 Count | Baby Wipes, 576 Ct. Hypoallergenic, Fragrance-Free, Plant-Based, 99% Water, Dermatologist Tested. For Sensitive Skin.",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/815sFQgWnjL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01NASH63G",
+     "price": 20.85,
+     "rating": 4.8,
+     "reviews": 56755,
+     "market": "US",
+     "category": "bebe",
+     "rank_now": 4,
+     "best_rank": 2
+    },
+    {
+     "id": "B0787P86ZZ",
+     "title": "Gildan Men's Crew T-Shirts, Multipack, Style G1100",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/710o0VupScL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0787P86ZZ",
+     "price": 14.97,
+     "rating": 4.6,
+     "reviews": 338485,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 5,
+     "best_rank": 5
+    },
+    {
+     "id": "B0CZPGX972",
+     "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Cloud Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51JNqP2C4rL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CZPGX972",
+     "price": 99.0,
+     "rating": 4.6,
+     "reviews": 31014,
+     "market": "US",
+     "category": "high-tech",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B0H136VQCZ",
+     "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Brown Leopard | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61REXDf7qRL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0H136VQCZ",
+     "price": 39.99,
+     "rating": 4.5,
+     "reviews": 7602,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B07MYVXSDH",
+     "title": "Huggies Little Snugglers Newborn Diapers, 84 Count | Newborn Essentials, Blowout Protection, Leakproof Protection, Luxury Softness, FastAbsorb System, Hypoallergenic",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81zq8d9yKTL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07MYVXSDH",
+     "price": 28.22,
+     "rating": 4.8,
+     "reviews": 104156,
+     "market": "US",
+     "category": "bebe",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B01KTULYO6",
+     "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81l5ZD2Gg8L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01KTULYO6",
+     "price": 36.99,
+     "rating": 4.6,
+     "reviews": 98846,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 7,
+     "best_rank": 6
+    },
+    {
+     "id": "B0GR1DVSQP",
+     "title": "Apple 2026 MacBook Air 15-inch Laptop with M5 chip: Built for AI, 15.3-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Sky Blue",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71oIkla4JSL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0GR1DVSQP",
+     "price": 1299.0,
+     "rating": 4.7,
+     "reviews": 906,
+     "market": "US",
+     "category": "informatique",
+     "rank_now": 7,
+     "best_rank": 7
+    },
+    {
+     "id": "B09BDGQYW5",
+     "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch Exterior, Dishwasher-Safe Parts",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71JqPgwUuIL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B09BDGQYW5",
+     "price": 32.99,
+     "rating": 4.6,
+     "reviews": 14126,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 7,
+     "best_rank": 7
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "market": "US",
+   "title": "Indéboulonnables",
+   "intro": "N° 1 de leur catégorie chacun des 6 jours relevés.",
+   "items": [
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282505,
+     "market": "US",
+     "category": "high-tech",
+     "days": 6
+    },
+    {
+     "id": "B00NTCH52W",
+     "title": "Amazon Basics 20-Pack AA Alkaline Batteries, 1.5 Volt, 10-Year Leak-Free Shelf Life, for Everyday and Household Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81x9-Q9qLfL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00NTCH52W",
+     "price": 9.99,
+     "rating": 4.7,
+     "reviews": 966203,
+     "market": "US",
+     "category": "sante",
+     "days": 6
+    },
+    {
+     "id": "B0FY6Y9WZT",
+     "title": "PlayStation DualSense™ Wireless Controller – Midnight Black - For PS5, PC, MAC & Mobile",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61GNEp3auhL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FY6Y9WZT",
+     "price": 74.0,
+     "rating": 4.7,
+     "reviews": 53255,
+     "market": "US",
+     "category": "jeux-video",
+     "days": 6
+    },
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282505,
+     "market": "US",
+     "category": "bricolage",
+     "days": 6
+    },
+    {
+     "id": "B01FV0F8H8",
+     "title": "Amazon Basics Multipurpose Copy Printer Paper, 8.5 x 11 Inches, 20 lb, 92 Bright, White, 1 Ream (500 Sheets), Jam-Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71gOCTFCCwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01FV0F8H8",
+     "price": 6.97,
+     "rating": 4.8,
+     "reviews": 234049,
+     "market": "US",
+     "category": "bureau",
+     "days": 6
+    }
+   ]
+  },
+  {
+   "type": "shopify",
+   "market": "US",
+   "title": "Entrées dans les boutiques",
+   "intro": "Produits arrivés cette semaine dans le top 12 « meilleures ventes » des boutiques suivies.",
+   "items": [
+    {
+     "id": "kith.com/khta050071-001",
+     "title": "Kith Treats for M&M’S® Racing Nolan Trucker Hat - Black",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHTA050071-001-Detail.jpg?v=1796413132",
+     "url": "https://kith.com/products/khta050071-001",
+     "price": 60.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 1,
+     "store": "Kith"
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "US",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "commanders vs titans",
+     "traffic": 200000,
+     "traffic_label": "200000+",
+     "day": "2026-12-06"
+    },
+    {
+     "title": "man utd vs coventry",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-05"
+    },
+    {
+     "title": "athletic vs real madrid",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-06"
+    },
+    {
+     "title": "mike mcdaniel",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-07"
+    },
+    {
+     "title": "ryan williams",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-07"
+    },
+    {
+     "title": "hawks vs heat",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-01"
+    },
+    {
+     "title": "dick vitale",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-03"
+    },
+    {
+     "title": "dejounte murray",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-03"
+    },
+    {
+     "title": "winter weather advisory",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-03"
+    },
+    {
+     "title": "rockstar",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}
