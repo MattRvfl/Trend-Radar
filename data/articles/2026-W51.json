@@ -1,0 +1,848 @@
+{
+ "id": "2026-W51",
+ "title": "La semaine du 8 décembre au 14 décembre",
+ "published": "2026-12-14T22:59:00+00:00",
+ "period": {
+  "from": "2026-12-08",
+  "to": "2026-12-14",
+  "days": 7
+ },
+ "editorial": null,
+ "summary": "plus forte montée : +15 places en Électroménager · Apple occupe 5 des 10 premières places en High-Tech (US)",
+ "sections": [
+  {
+   "type": "climbers",
+   "market": "FR",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 14 décembre comparé à celui du 8 décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B0D5XNCSRQ",
+     "title": "WIE Cave à Vin 18 Bouteilles 53L Réfrigérateur à Vin 5°C-18°C | Negro, Cave à Vin Verre Porte, 6 Étagère, Panneau Tactile, LED Intérieur, Frigo Vin Bar, Refroidissement par Compresseur",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61mBl1Ic72L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0D5XNCSRQ",
+     "price": null,
+     "rating": 4.2,
+     "reviews": 1145,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 15,
+     "rank_before": 30,
+     "change": 15
+    },
+    {
+     "id": "B0FVFCHC3W",
+     "title": "DJ Set, Jeu de société Musical, Blind Test à thèmes cachés, Famille et Amis | Quiz Musical en Famille ou Entre Amis, 80 thèmes, 560 chansons, 3 à 16 Joueurs dès 12 Ans, Parties de 20 Min, Cadeau de Noël",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71KJz-H6+4L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FVFCHC3W",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 530,
+     "market": "FR",
+     "category": "jouets",
+     "rank_now": 10,
+     "rank_before": 24,
+     "change": 14
+    },
+    {
+     "id": "B0CVH183DK",
+     "title": "DL SERVICE Panier à Couverts pour Lave-Vaisselle Ariston Hotpoint Indesit | Porte-Couverts pour Lave-Vaisselle, Panier à Couverts de rechange",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/51yiH1xbImL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CVH183DK",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 1772,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 11,
+     "rank_before": 24,
+     "change": 13
+    },
+    {
+     "id": "B0DJ8MD5KK",
+     "title": "SGQTZDZQ Cadeaux Doigt d'honneur, Boîte cadeau surprise hilarante avec doigt d'honneur, Blague de main avec pop-up et boîte pour adultes, Cadeau pop-up parfait pour blagues d'adultes (jouer des tours",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61njgnCg+VL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DJ8MD5KK",
+     "price": null,
+     "rating": 4.2,
+     "reviews": 648,
+     "market": "FR",
+     "category": "jouets",
+     "rank_now": 12,
+     "rank_before": 25,
+     "change": 13
+    },
+    {
+     "id": "B0C2PN2TBG",
+     "title": "Asmodee - Trio - Jeu de Cartes Made in France - Récompensé As d'or 2024 | Jeu de Société pour Famille et Enfants dès 7 Ans - Déduction et Mémoire - 3 à 6 Joueurs - 15 Min - Version Française",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81YJwZk4u8L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0C2PN2TBG",
+     "price": 7.91,
+     "rating": 4.8,
+     "reviews": 2317,
+     "market": "FR",
+     "category": "jouets",
+     "rank_now": 14,
+     "rank_before": 27,
+     "change": 13
+    },
+    {
+     "id": "B0967L5GKP",
+     "title": "Lindt - Boîte CHAMPS-ÉLYSÉES Édition Or - Assortiment de Chocolats au Lait, Noirs et Blancs - Pralinés, Croustillants et Onctueux - Idéal pour Noël, 468g",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81jAsX-TNFL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0967L5GKP",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 883,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 2,
+     "rank_before": 14,
+     "change": 12
+    },
+    {
+     "id": "B0H9RW5QTP",
+     "title": "SONGMICS Mini Frigo, Réfrigérateur Portable Chaud et Froid, 4L | Silencieux 25 dB, 28 x 20,5 x 29,5 cm, 12V/230V pour Chambre et Voiture, Aluminium et ABS, Noir, ERF001B101",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71R8ZANPCGL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0H9RW5QTP",
+     "price": null,
+     "rating": 4.1,
+     "reviews": 67,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 13,
+     "rank_before": 25,
+     "change": 12
+    },
+    {
+     "id": "B08BTZK7CT",
+     "title": "CULTIVEA® - Mini Kit Zen Bonsaï à Faire Pousser, 6 Variétés pour Jardinage | Red Maple, Chinese Cercis, Albizia, Cornus Kousa, Norway Spruce, graines à cultiver, Idée Cadeau, Marque Française",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81XBCLXY8-L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08BTZK7CT",
+     "price": null,
+     "rating": 4.0,
+     "reviews": 5659,
+     "market": "FR",
+     "category": "jardin",
+     "rank_now": 2,
+     "rank_before": 13,
+     "change": 11
+    },
+    {
+     "id": "B0C629YDFJ",
+     "title": "edihome, Cadre Photo A3, (1 Unité), 29,7 x 42, en Bois, Laminé Acrylique, pour Diplôme Universitaires, Mural, Décoration de Salon (Noir, 1 unité)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/615TI+CAl3L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0C629YDFJ",
+     "price": 8.66,
+     "rating": 4.2,
+     "reviews": 4231,
+     "market": "FR",
+     "category": "cuisine-maison",
+     "rank_now": 12,
+     "rank_before": 22,
+     "change": 10
+    },
+    {
+     "id": "B00KSFLASS",
+     "title": "Jeu de 2 chaînes à neige 9mm en métal pour voiture Taille 130 avec tendeur automatique Goodyear",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81aQEg1oRcL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B00KSFLASS",
+     "price": 21.76,
+     "rating": 4.6,
+     "reviews": 4492,
+     "market": "FR",
+     "category": "auto",
+     "rank_now": 6,
+     "rank_before": 15,
+     "change": 9
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "FR",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B00MW8G62E",
+     "title": "Amazon Basics Lot de 100 protections pour déjections canines, anti-fuite, 5 couches, surface à séchage rapide, taille classique, pour chiens et chiots, Bleu",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61U4DzWFfOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B00MW8G62E",
+     "price": 15.46,
+     "rating": 4.4,
+     "reviews": 223606,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B001VEJB7M",
+     "title": "Scotch 3M 371 Ruban d’emballage, Marron, 50 mm x 66 m, lot de 3 rouleaux | Ruban industriel haute performance pour fermeture de cartons, déménagement, emballage et expédition",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61QxYqxZCcL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B001VEJB7M",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 3093,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0GZW3TCF7",
+     "title": "Grand Theft Auto VI - Xbox Series X/S (Code en boîte)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81X0uUS10iL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0GZW3TCF7",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 109,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B0HSVSJTC2",
+     "title": "Krups - Tubes de service pour tireuse à bière Beertender - Lot de 10 tubes | Accessoire indispensable pour tireuse a biere Beertender - Compatible avec futs Heineken - Pelforth - Affligem et Desperados",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/51drAz4d8lL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HSVSJTC2",
+     "price": 13.98,
+     "rating": 4.6,
+     "reviews": 6781,
+     "market": "FR",
+     "category": "electromenager",
+     "rank_now": 7,
+     "best_rank": 7
+    },
+    {
+     "id": "B0D5MFLFM2",
+     "title": "Pukka Coffret Sélection Tisanes Bio, Idée Cadeau, 9 Saveurs 45 Sachets | 45 sachets bio, 9 saveurs dont matcha, gingembre, camomille, cadeau Saint-Valentin ou anniversaire, certifié bio, mixte",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/710O+0XwYQL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0D5MFLFM2",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 9529,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 7,
+     "best_rank": 7
+    },
+    {
+     "id": "B0H5CSJQHB",
+     "title": "Awatty Tableau Lumineux LED Rechargeable, Tablette de Dessin Lumineuse 16 Pouces avec 7 Couleurs et 10 Effets de Lumière, Planche à Dessin Effaçable Mémo Cadeau pour Anniversaire/Noël Enfants 4-12 Ans",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/815qn0rRE7L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0H5CSJQHB",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 369,
+     "market": "FR",
+     "category": "cuisine-maison",
+     "rank_now": 15,
+     "best_rank": 7
+    },
+    {
+     "id": "B0F7M271NQ",
+     "title": "Fairy Platinum Plus Lave-Vaisselle Tout-en-1 Citron 150 tablettes (5x30) | Élimine les résidus alimentaires tenaces. Technologie anti-terne qui redonne l’éclat. Prévient le calcaire.",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81DZ7FD5cAL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0F7M271NQ",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 11183,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 9,
+     "best_rank": 9
+    },
+    {
+     "id": "B006DUPURO",
+     "title": "Le Petit Marseillais Soin Lèvres Nutrition, 2 tubes de baume de 4,9 g | Baume à lèvres pour lèvres desséchées, Stick à lèvres au beurre de karité, à l'amande douce et à l'huile d'argan",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71ApmO5CywL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B006DUPURO",
+     "price": 1.87,
+     "rating": 4.6,
+     "reviews": 2689,
+     "market": "FR",
+     "category": "beaute",
+     "rank_now": 22,
+     "best_rank": 9
+    },
+    {
+     "id": "B0GNS3H8DL",
+     "title": "Dash 2en1 PODS Lessive en Capsule Fraîcheur de Coton 33 lavages | 33 lavages. Jusqu’à 3 semaines de fraîcheur avec l’adoucissant Lenor. Élimine les odeurs. Fabriqué en France.",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71TfEdfFz2L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0GNS3H8DL",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 88,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 10,
+     "best_rank": 10
+    },
+    {
+     "id": "B0HF7VK6LX",
+     "title": "Minecraft (comprend Super Mario Pack Spécial Mash-Up) Nintendo Switch 2",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81FJKM45RSL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HF7VK6LX",
+     "price": 18.41,
+     "rating": 4.6,
+     "reviews": 34,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 11,
+     "best_rank": 11
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "FR",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "lavrov",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-14"
+    },
+    {
+     "title": "dominique de villepin",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-10"
+    },
+    {
+     "title": "gadi eisenkot",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-10"
+    },
+    {
+     "title": "leclerc gifi",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-11"
+    },
+    {
+     "title": "agriculteur",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-09"
+    },
+    {
+     "title": "frank miller",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-08"
+    },
+    {
+     "title": "you can see everything",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-09"
+    },
+    {
+     "title": "jean luc lahaye",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-09"
+    },
+    {
+     "title": "eugénie bastié",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-10"
+    },
+    {
+     "title": "missile",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "type": "climbers",
+   "market": "US",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 14 décembre comparé à celui du 8 décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B0C3ZTKRGX",
+     "title": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/Kids/Adults/Men/Boys/Girls, Auto Light Up, Rechargeable, Waterproof, 175g",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81vsAxy1YLL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0C3ZTKRGX",
+     "price": 19.99,
+     "rating": 4.5,
+     "reviews": 14282,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 7,
+     "rank_before": 29,
+     "change": 22
+    },
+    {
+     "id": "B000FNFL0G",
+     "title": "Royal Dansk Butter Cookies, Assorted Snacks Made with Real Butter, 12 Oz | Perfect for coffee or tea, assorted Danish butter cookies made with real butter, in a cookie tin for sharing and hosting",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/815cjZt3p+L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B000FNFL0G",
+     "price": 4.48,
+     "rating": 4.6,
+     "reviews": 110541,
+     "market": "US",
+     "category": "epicerie",
+     "rank_now": 4,
+     "rank_before": 21,
+     "change": 17
+    },
+    {
+     "id": "B0CH9K8NST",
+     "title": "Lying Cat Lamp Funny Gifts, 16 Colors+5 Dimming+Silicone Random Stuff, Touch+Remote+Recharge Night Light, Cool Lamp Cute Gag Weird Stuff Desk Decor, Christmas White Elephant Gifts for Women/Men/Teens",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61rDldADCNL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CH9K8NST",
+     "price": 19.79,
+     "rating": 4.6,
+     "reviews": 5142,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 5,
+     "rank_before": 21,
+     "change": 16
+    },
+    {
+     "id": "B0FXJ8VZ39",
+     "title": "Amazon Kindle 16GB (newest model), Now thinner, lighter, and faster, 6\" display, Ube",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51GgxKqi4SL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FXJ8VZ39",
+     "price": 119.99,
+     "rating": 4.2,
+     "reviews": 757,
+     "market": "US",
+     "category": "high-tech",
+     "rank_now": 11,
+     "rank_before": 26,
+     "change": 15
+    },
+    {
+     "id": "B0BQPNMXQV",
+     "title": "JBL Vibe Beam - True Wireless Earbuds - Black | Wireless Bluetooth earbuds with JBL Deep Bass Sound, up to 32h, Smart Ambient and splash and dust resistance",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/41+1Csr1pSL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0BQPNMXQV",
+     "price": 29.95,
+     "rating": 4.2,
+     "reviews": 42361,
+     "market": "US",
+     "category": "high-tech",
+     "rank_now": 7,
+     "rank_before": 21,
+     "change": 14
+    },
+    {
+     "id": "B0CLGK9159",
+     "title": "VeraCosy Men's Memory Foam Slippers Comfy Durable Moccasin House Shoes | Birthday Gifts, Soft, Slip-on, Supportive, Breathable, Machine-Washable, Indoor Outdoor",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71M7nIYmIBL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CLGK9159",
+     "price": 14.53,
+     "rating": 4.5,
+     "reviews": 6462,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 14,
+     "rank_before": 27,
+     "change": 13
+    },
+    {
+     "id": "B0C3HCD34R",
+     "title": "Soundcore by Anker Q20i Hybrid Active Noise Cancelling Headphones, Black | Over-Ear, Bluetooth, 40H ANC Playtime, Hi-Res Audio, Big Bass, Transparency Mode, Customize via App, Travel, Home, Office",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71XBzSvq-NL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0C3HCD34R",
+     "price": 39.99,
+     "rating": 4.5,
+     "reviews": 83620,
+     "market": "US",
+     "category": "high-tech",
+     "rank_now": 15,
+     "rank_before": 27,
+     "change": 12
+    },
+    {
+     "id": "B0FNNCKC3J",
+     "title": "Hotdot Rechargeable Hand Warmers 2 Pack, LED Temperature & Battery Display, 4 Heat Levels, Fast Heating Electric Hand Warmers, Gifts for Women and Men",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81VE0OJYV3L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FNNCKC3J",
+     "price": 24.99,
+     "rating": 4.5,
+     "reviews": 7806,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 4,
+     "rank_before": 15,
+     "change": 11
+    },
+    {
+     "id": "B0BTNT4225",
+     "title": "Damaged Screw Extractor Set,Christmas Stocking Stuffers for Adults Men Him | Gifts for Men,Mens Gifts for Dad,Husband,Stripped Screws Bolt Drill Bit Tools for Easy Removal of Rusty Broken Screw",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61gp+upu7vL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0BTNT4225",
+     "price": 8.97,
+     "rating": 4.2,
+     "reviews": 10763,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 6,
+     "rank_before": 17,
+     "change": 11
+    },
+    {
+     "id": "B0DP7GYWF7",
+     "title": "EMBALLAX Shipping Bags (30 Pack) with Label Pouch - 8x12, 10x14 & 12x16 - Poly Mailers for Clothes, Self-Seal Plastic Mailing Envelopes - Tear & Water-Resistant Packaging Bags for Clothing, Not Padded",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71cLhAJfEFL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DP7GYWF7",
+     "price": 9.99,
+     "rating": 4.8,
+     "reviews": 4306,
+     "market": "US",
+     "category": "bureau",
+     "rank_now": 10,
+     "rank_before": 21,
+     "change": 11
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "US",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B00JUM3BSM",
+     "title": "Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/91V+Dy5+d1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00JUM3BSM",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 174008,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 4,
+     "best_rank": 2
+    },
+    {
+     "id": "B0FY6X2XXY",
+     "title": "PlayStation DualSense™ Wireless Controller - for PS5, PC, MAC & Mobile",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51zRVFcqMLL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FY6X2XXY",
+     "price": 74.0,
+     "rating": 4.7,
+     "reviews": 54079,
+     "market": "US",
+     "category": "jeux-video",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B086LDXW63",
+     "title": "Hanes mens Underwear Boxer Briefs Pack, Cool & Breathable Cotton Moisture-wicking Underwear for Men, No Ride Up",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81ErrsYxaTL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B086LDXW63",
+     "price": null,
+     "rating": 4.4,
+     "reviews": 145621,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 5,
+     "best_rank": 5
+    },
+    {
+     "id": "B01KTUK3PM",
+     "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/818b3hI8d9L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01KTUK3PM",
+     "price": 36.99,
+     "rating": 4.6,
+     "reviews": 99003,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B0CMP9M725",
+     "title": "TOSY Flying Ring - 36 Multicolor RGB or 12 Single-Color LEDs, Super Bright, Christmas & Birthday Gift for Kids & Teens, Auto Light-Up, Safe & Soft, Waterproof, Lightweight Pool & Beach Toy",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/91HHiCi7wwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CMP9M725",
+     "price": 15.49,
+     "rating": 4.3,
+     "reviews": 19011,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 6,
+     "best_rank": 6
+    },
+    {
+     "id": "B0DLZBY9W6",
+     "title": "Huggies Little Snugglers Diapers Size 1, 198 Count (6 Packs of 33) | Blowout Protection, Leakproof Protection, Luxury Softness, FastAbsorb System, Hypoallergenic, Fragrance Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81qAsT0PpVL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DLZBY9W6",
+     "price": 40.89,
+     "rating": 4.8,
+     "reviews": 104398,
+     "market": "US",
+     "category": "bebe",
+     "rank_now": 8,
+     "best_rank": 6
+    },
+    {
+     "id": "B00K5CN2EE",
+     "title": "Nike Unisex Adult Everyday Cushioned Training Crew Socks (6-Packs) | Mens and Womens",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/516gF87ZF1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00K5CN2EE",
+     "price": 18.99,
+     "rating": 4.6,
+     "reviews": 26411,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 7,
+     "best_rank": 7
+    },
+    {
+     "id": "B0C3ZTKRGX",
+     "title": "TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift for Teens/Kids/Adults/Men/Boys/Girls, Auto Light Up, Rechargeable, Waterproof, 175g",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81vsAxy1YLL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0C3ZTKRGX",
+     "price": 19.99,
+     "rating": 4.5,
+     "reviews": 14282,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 7,
+     "best_rank": 7
+    },
+    {
+     "id": "B07BJL37G1",
+     "title": "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71OXZe1wq5L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07BJL37G1",
+     "price": 11.12,
+     "rating": 4.6,
+     "reviews": 10355,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 9,
+     "best_rank": 9
+    },
+    {
+     "id": "B0F45VFNSP",
+     "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Wildrose | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/516oYadiqQL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0F45VFNSP",
+     "price": 23.99,
+     "rating": 4.5,
+     "reviews": 7714,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 11,
+     "best_rank": 10
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "market": "US",
+   "title": "Indéboulonnables",
+   "intro": "N° 1 de leur catégorie chacun des 7 jours relevés.",
+   "items": [
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282697,
+     "market": "US",
+     "category": "high-tech",
+     "days": 7
+    },
+    {
+     "id": "B0FJN3BTPV",
+     "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/41ZPiDU6woL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FJN3BTPV",
+     "price": 29.99,
+     "rating": 4.6,
+     "reviews": 150929,
+     "market": "US",
+     "category": "sport",
+     "days": 7
+    },
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282697,
+     "market": "US",
+     "category": "bricolage",
+     "days": 7
+    }
+   ]
+  },
+  {
+   "type": "rush",
+   "market": "US",
+   "title": "Ruées",
+   "intro": "Catégories dont au moins 5 des 10 premières places reviennent au même nom.",
+   "items": [
+    {
+     "id": "B0FQFB8FMG",
+     "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, USB-C Charging",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FQFB8FMG",
+     "price": 149.0,
+     "rating": 4.5,
+     "reviews": 19708,
+     "market": "US",
+     "category": "high-tech",
+     "brand": "apple",
+     "share": 5,
+     "of": 10
+    }
+   ]
+  },
+  {
+   "type": "shopify",
+   "market": "US",
+   "title": "Entrées dans les boutiques",
+   "intro": "Produits arrivés cette semaine dans le top 12 « meilleures ventes » des boutiques suivies.",
+   "items": [
+    {
+     "id": "kith.com/khl151056-906",
+     "title": "Marvel | Kith for Doctor Doom Enamel Keychain - Multi",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHL151056-906-Detail.jpg?v=1796837552",
+     "url": "https://kith.com/products/khl151056-906",
+     "price": 25.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 1,
+     "store": "Kith"
+    },
+    {
+     "id": "kith.com/khla150191-001",
+     "title": "STAR WARS™ | Kith Card Deck - Black",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150191-001-Detail_8d1cbb40-1c45-405e-9837-d856fb77d38f.jpg?v=1795553898",
+     "url": "https://kith.com/products/khla150191-001",
+     "price": 65.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 2,
+     "store": "Kith"
+    },
+    {
+     "id": "www.colourpop.com/stone-cold-fox-cool-tone-eyeshadow-palette",
+     "title": "Stone Cold Fox",
+     "image": "https://cdn.shopify.com/s/files/1/1338/0845/products/4845927039058-Stone-Cold-Fox-EyePalette-StoneColdFox-1.jpg?v=1668564908",
+     "url": "https://www.colourpop.com/products/stone-cold-fox-cool-tone-eyeshadow-palette",
+     "price": 35.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 12,
+     "store": "ColourPop"
+    },
+    {
+     "id": "www.summerfridays.com/jet-lag-eye-patches",
+     "title": "Jet Lag™ Eye Patches",
+     "image": "https://cdn.shopify.com/s/files/1/2382/2877/files/Jet-Lag-Eye-Patches-with-Box.jpg?v=1742317136",
+     "url": "https://www.summerfridays.com/products/jet-lag-eye-patches",
+     "price": 24.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 12,
+     "store": "Summer Fridays"
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "US",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "frank miller",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-08"
+    },
+    {
+     "title": "best chance white christmas regions",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-11"
+    },
+    {
+     "title": "usa vs jamaica",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-13"
+    },
+    {
+     "title": "el nino winter snow states",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-14"
+    },
+    {
+     "title": "barcelona - espanyol",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-08"
+    },
+    {
+     "title": "andrew van ginkel",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-08"
+    },
+    {
+     "title": "covid variants",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-10"
+    },
+    {
+     "title": "devin bush",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-13"
+    },
+    {
+     "title": "barcelona vs espanyol",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-08"
+    },
+    {
+     "title": "james wade",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-10"
+    }
+   ]
+  }
+ ]
+}
