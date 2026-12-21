@@ -1,0 +1,848 @@
+{
+ "id": "2026-W52",
+ "title": "La semaine du 16 décembre au 21 décembre",
+ "published": "2026-12-21T13:16:28+00:00",
+ "period": {
+  "from": "2026-12-16",
+  "to": "2026-12-21",
+  "days": 6
+ },
+ "editorial": null,
+ "summary": "plus forte montée : +20 places en Bricolage",
+ "sections": [
+  {
+   "type": "climbers",
+   "market": "FR",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 21 décembre comparé à celui du 16 décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B001J8C7JE",
+     "title": "Scotch Ruban Adhésif Transparent, 8 Rouleaux, 19mm x 33m - Ruban Adhésif Transparent à Usage Général pour l'Ecole, la Maison et le Bureau (l'emballage peut varier)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81JlaEmQuwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B001J8C7JE",
+     "price": 4.26,
+     "rating": 4.6,
+     "reviews": 22023,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 3,
+     "rank_before": 23,
+     "change": 20
+    },
+    {
+     "id": "B0748MY3SW",
+     "title": "Vitakraft Safari Éléphant, jouet pour chien, peluche, couineur (1 pièce) | jouet douillet, rembourrage souple, en velours côtelé robuste, couine en jouant, pour chiens de toutes tailles, env. 17,5 cm",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81DuJaEpRgL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0748MY3SW",
+     "price": 4.82,
+     "rating": 4.3,
+     "reviews": 4980,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 12,
+     "rank_before": 28,
+     "change": 16
+    },
+    {
+     "id": "B097JWGZ67",
+     "title": "Oral-B Brosse à Dents Electrique Pro 1 avec 3 Brossettes de Rechange, Noire | 3 Modes de Nettoyage dont Douceur, Brossage avec des Oscillo-Rotations et Pulsations, Chargeur, Emballage en Carton",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/812ICi4FR4L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B097JWGZ67",
+     "price": 24.99,
+     "rating": 4.4,
+     "reviews": 4503,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 12,
+     "rank_before": 27,
+     "change": 15
+    },
+    {
+     "id": "B08GYDSD72",
+     "title": "Kit Soins Barbe Homme, Oukzon 10 en 1 Coffret Barbe Idee Cadeau Homme | Kit Barbe Professionnel avec Huile Barbe, Shampoing, Cadeau Saint Valentin Fete des Peres Secret Santa pour Papa, Frere, Mari",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81o-6UOVrML._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08GYDSD72",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 7373,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 10,
+     "rank_before": 20,
+     "change": 10
+    },
+    {
+     "id": "B0160VM4LU",
+     "title": "TRIXIE Carton griffoir Solide Wild Cat pour Chat – 41 × 24 × 7 cm | Griffoir en Carton ondulé Solide avec Herbe à Chat – pour l’Entretien des Griffes et l’Occupation – pour Chats",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/613-eNoY5cL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0160VM4LU",
+     "price": 5.66,
+     "rating": 4.5,
+     "reviews": 16247,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 9,
+     "rank_before": 18,
+     "change": 9
+    },
+    {
+     "id": "B0C3VZ57NY",
+     "title": "Blukar Lampe Torche LED Rechargeable, 2000L Lampe de Poche Ultra Puissante | IPX6 Étanche, 5 Modes d'éclairage & Zoomable, Torche en Aluminium & Longue Durée pour Camping/Randonnée/Urgence",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/711Xs+piIkL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0C3VZ57NY",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 19434,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 16,
+     "rank_before": 25,
+     "change": 9
+    },
+    {
+     "id": "B08S3FMVV7",
+     "title": "OIVO Chargeur Manette PS5, 2H Rapide Chargeur ps5 avec 2 Types de Câble pour Manette PS5, Station de Chargement Compatible avec Manettes DualSense PlayStation 5",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71FglCT1vNL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08S3FMVV7",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 19625,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 19,
+     "rank_before": 28,
+     "change": 9
+    },
+    {
+     "id": "B086NBCJYP",
+     "title": "Command Languettes Accroches Tableaux Moyen Modèle - 8 Paires (16 Languettes) Blanc - Supporte jusqu'à 5 kg - Sans Outils - Fixation sans Dommages",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81ViG9i-RUL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B086NBCJYP",
+     "price": 7.8,
+     "rating": 4.4,
+     "reviews": 12135,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 21,
+     "rank_before": 30,
+     "change": 9
+    },
+    {
+     "id": "B0F3JR79YY",
+     "title": "Nintendo Switch 2 Manette Pro | À utiliser uniquement avec la Nintendo Switch 2",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61i4WR7HNFL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0F3JR79YY",
+     "price": 60.82,
+     "rating": 4.8,
+     "reviews": 3861,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 23,
+     "rank_before": 30,
+     "change": 7
+    },
+    {
+     "id": "B09BJTVZJ9",
+     "title": "LEGRAND - Fiche Multiprise Triplite - 3 Prises Frontales avec Terre - Positionnement Horizontal - Sécurité Enfant Intégrée - Blanc et Gris Clair",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/6197XCZcb4L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B09BJTVZJ9",
+     "price": 3.97,
+     "rating": 4.7,
+     "reviews": 2909,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 9,
+     "rank_before": 14,
+     "change": 5
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "FR",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0BYJGH8SG",
+     "title": "Colle instantanée universelle liquide 50 g - colle tout usage universelle | pour bois, verre, métal, multi-usage, dosage précis, transparente, imperméable, thermorésistante",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71zpTfs1zJL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0BYJGH8SG",
+     "price": 4.87,
+     "rating": 4.6,
+     "reviews": 12989,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0DP1SJ555",
+     "title": "Oral-B Brosse à Dents Electrique iO 2 avec 1 Brossette de Rechange, Rose | 3 Modes de Brossage Silencieux dont Douceur, Capteur de Pression sur les Gencives, Batterie Rechargeable, Etui",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81NUi4xi-7L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DP1SJ555",
+     "price": 33.32,
+     "rating": 4.2,
+     "reviews": 3147,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B08FBB9F9X",
+     "title": "Gillette Rasoir Homme Fusion 5, avec 11 Cartouches, Noir | Manche Réutilisable, Tête de Rechange à 5 Lames en Acier Inoxydable pour Rasage Confortable, Garde-Confort à Micro-Lamelles",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81wDwbRnCvL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08FBB9F9X",
+     "price": 15.82,
+     "rating": 4.7,
+     "reviews": 564,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 19,
+     "best_rank": 3
+    },
+    {
+     "id": "B0919H77FL",
+     "title": "VALUEMAX Pince à Rivets 4 en 1 avec 200 Rivets | 4 Têtes Remplaçables 2,4mm-3,2mm-4,0mm-4,8mm, Riveteuse Compacte pour Métal, Plastique, Bois",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71ThJ6pBZ1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0919H77FL",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 2297,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 7,
+     "best_rank": 7
+    },
+    {
+     "id": "B0HTF7YCC4",
+     "title": "Balle Interactive Intelligente, Jouet Chien Jouet Interactif Pour Chien, 2026 Nouve Intelligent Chargement Par USBJouet, Résistante Aux Morsures Pour Jeu En Intérieur/Extérieur Et Nuit Cadeau Chiens",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/719WOZob6ML._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HTF7YCC4",
+     "price": null,
+     "rating": 2.1,
+     "reviews": 10,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 8,
+     "best_rank": 7
+    },
+    {
+     "id": "B08GYDSD72",
+     "title": "Kit Soins Barbe Homme, Oukzon 10 en 1 Coffret Barbe Idee Cadeau Homme | Kit Barbe Professionnel avec Huile Barbe, Shampoing, Cadeau Saint Valentin Fete des Peres Secret Santa pour Papa, Frere, Mari",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81o-6UOVrML._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B08GYDSD72",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 7373,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 10,
+     "best_rank": 10
+    },
+    {
+     "id": "B0HVJ9H461",
+     "title": "Générique Balle Rebondissante Chien, Ballon Sauteur pour Chien, 2-en-1 Balles Magique Disque Volant avec 6 Lumières Intégrées, Intérieur et Extérieur，bleu",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61MjsYJVtOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HVJ9H461",
+     "price": null,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 10,
+     "best_rank": 10
+    },
+    {
+     "id": "B07GYTF1F4",
+     "title": "BAMBUA Massage Tete avec 24 Doigts - Masseur Tete Qualité Supérieure - Massage Crane pour des Sensations de Relaxation Durable - Idéal cadeau",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81iHJbbUfOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B07GYTF1F4",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 3107,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 17,
+     "best_rank": 14
+    },
+    {
+     "id": "B0DJNHX7K5",
+     "title": "Summerbrite Accroche Tableau Sans Percer, 15 Paires (30 Languettes, XL) | Bandes Adhésives Auto-Agrippantes pour Cadres, Posters et Décorations, Tenue jusqu'à 6,8 kg avec 4 Paires, Sans Clou ni Vis",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/7185o+ScUQL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DJNHX7K5",
+     "price": null,
+     "rating": 4.3,
+     "reviews": 3541,
+     "market": "FR",
+     "category": "bricolage",
+     "rank_now": 15,
+     "best_rank": 15
+    },
+    {
+     "id": "B0FDVFQCFR",
+     "title": "Turtle Beach Airlite Fit, casque gaming filaire pour Nintendo Switch 2 | Noir et blanc, adapté à Nintendo Switch OLED, micro Flip-to-Mute, coussinets confortables, haut-parleurs 40 mm, léger",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71Uhz4zbmZL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0FDVFQCFR",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 284,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 22,
+     "best_rank": 16
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "FR",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "m6",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-16"
+    },
+    {
+     "title": "ibu cup",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-17"
+    },
+    {
+     "title": "remboursement",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-18"
+    },
+    {
+     "title": "édouard geffray",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-18"
+    },
+    {
+     "title": "princesse maria carolina de bourbon des deux-siciles",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-18"
+    },
+    {
+     "title": "match psg ce soir",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-16"
+    },
+    {
+     "title": "biathlon",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-16"
+    },
+    {
+     "title": "gendarmerie",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-17"
+    },
+    {
+     "title": "saint-christophe-de-valains",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-18"
+    },
+    {
+     "title": "chèque",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "type": "climbers",
+   "market": "US",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 21 décembre comparé à celui du 16 décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B0H7FF64NK",
+     "title": "Just Dance 2027: Decades of Hits - Limited Edition - Nintendo Switch Code In Box",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81FxlUEXpBL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0H7FF64NK",
+     "price": 23.11,
+     "rating": 4.3,
+     "reviews": 93,
+     "market": "US",
+     "category": "jeux-video",
+     "rank_now": 2,
+     "rank_before": 27,
+     "change": 25
+    },
+    {
+     "id": "B08HDJC2JF",
+     "title": "Foam Airplanes - Stocking Stuffers for Kids All Ages 4 5 6 7 8 9 10 Year Old - Best Toy Gift - Boy Toys Stocking Stuffer Gifts - Air Plane Gift Idea - Easter Basket Gifts for Boys & Girls Party Favors",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/816FmlG3KuL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B08HDJC2JF",
+     "price": 7.95,
+     "rating": 4.3,
+     "reviews": 5617,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 6,
+     "rank_before": 28,
+     "change": 22
+    },
+    {
+     "id": "B0CW5DGVG6",
+     "title": "Teen Girl Gifts Trendy Stuff Galaxy Projector Night Light Projector, 18-Color Lava Lamp Christmas Gift for Men White Elephant Gifts Birthday Gifts for Women, 10 Brightness LED Lights for Bedroom Decor",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81QhhES61yL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CW5DGVG6",
+     "price": 29.99,
+     "rating": 4.4,
+     "reviews": 5208,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 3,
+     "rank_before": 24,
+     "change": 21
+    },
+    {
+     "id": "B08X94JGJ1",
+     "title": "Holiday Christmas Nuts Gift Basket - Assortment of Sweet & Roasted Salted Gourmet Nuts - Food Gift Box for Dad, Him, Husband, Christmas, Father's Day, Mother's Day, Sympathy, Family, Men & Women",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/919ORz0v6IL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B08X94JGJ1",
+     "price": 22.95,
+     "rating": 4.5,
+     "reviews": 6700,
+     "market": "US",
+     "category": "epicerie",
+     "rank_now": 8,
+     "rank_before": 27,
+     "change": 19
+    },
+    {
+     "id": "B0B45RTFQH",
+     "title": "UIXJODO Gel Pens, 5 Pcs 0.5mm Black Ink Pens Fine Point Smooth Writing Pens, High-End Series Pens for Journaling Note Taking, Cute Office School Supplies Gifts for Women Men (Morandi)",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61pXbtOUuRL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0B45RTFQH",
+     "price": 6.79,
+     "rating": 4.6,
+     "reviews": 18684,
+     "market": "US",
+     "category": "bureau",
+     "rank_now": 11,
+     "rank_before": 27,
+     "change": 16
+    },
+    {
+     "id": "B0BY2GD9VC",
+     "title": "ETENWOLF T300 Digital Tire Pressure Gauge 200 PSI for Car, RV, Truck, Bikes | with Replaceable AAA Batteries, Industrial Tire Gauge Calibrated to ANSI B40.7 Grade 2A(±0.5%), Vivid Orange",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51fj8FCWOfL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0BY2GD9VC",
+     "price": 7.98,
+     "rating": 4.6,
+     "reviews": 10329,
+     "market": "US",
+     "category": "auto",
+     "rank_now": 12,
+     "rank_before": 28,
+     "change": 16
+    },
+    {
+     "id": "B07CLXD2V4",
+     "title": "VeraCosy Men's Two-Tone House Slippers Memory Foam Indoor Rubber Sole | Supportive, Indoor/Outdoor, Comfy, Non-Slip, Machine Washable, Lightweight, Gift-Ready",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81awKn+wuaL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07CLXD2V4",
+     "price": 11.48,
+     "rating": 4.5,
+     "reviews": 43052,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 13,
+     "rank_before": 29,
+     "change": 16
+    },
+    {
+     "id": "B00CPDWT2M",
+     "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Durable, Super Chewer, Made in USA, Dog Bones, Long-Lasting, A Size for Every Dog, Keeps Them Busy",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71P8ddyjJOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00CPDWT2M",
+     "price": 12.78,
+     "rating": 4.5,
+     "reviews": 111044,
+     "market": "US",
+     "category": "animaux",
+     "rank_now": 14,
+     "rank_before": 29,
+     "change": 15
+    },
+    {
+     "id": "B0CTP56C5R",
+     "title": "JBL Clip 5 - Ultra-Portable, Waterproof & Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy bass, Integrated Carabiner, Up to 12 Hours of Play, Made in Part with Recycled Materials (Black)",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81BdIR8hyUL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CTP56C5R",
+     "price": 49.95,
+     "rating": 4.6,
+     "reviews": 9893,
+     "market": "US",
+     "category": "high-tech",
+     "rank_now": 9,
+     "rank_before": 22,
+     "change": 13
+    },
+    {
+     "id": "B0DTB2N2D9",
+     "title": "Crayola Marker Airbrush Spray Art Kit, Arts & Crafts Toys, Holiday Gift | With 8 Washable Markers & 5 Stencils, Arts & Crafts Toys for Kids, Ages 6+, Battery-Powered Sprayer Kids Activities",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81161P5MeNL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DTB2N2D9",
+     "price": 23.28,
+     "rating": 4.8,
+     "reviews": 1775,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 9,
+     "rank_before": 22,
+     "change": 13
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "US",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0FFTP9BNY",
+     "title": "Owala FreeSip Stainless Steel Water Bottle 32 oz Lost Signal | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51Tu-FdiTWL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FFTP9BNY",
+     "price": 34.99,
+     "rating": 4.6,
+     "reviews": 151755,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0GZ4TC53C",
+     "title": "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters HUNTR/X | Slow-Flow Glitter Squishy Sensory Toys, Squeeze Stress Ball for Kids and Teens, Satisfying Sugar Squish Fidget",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81NkqPC1leL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0GZ4TC53C",
+     "price": 8.99,
+     "rating": 4.6,
+     "reviews": 108,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 2,
+     "best_rank": 1
+    },
+    {
+     "id": "B0DDL1FC2J",
+     "title": "TOSY Flying Ring - 36 Multicolor RGB or 12 Single-Color LEDs, Super Bright, Christmas & Birthday Gift for Kids & Teens, Auto Light-Up, Safe & Soft, Waterproof, Lightweight Pool & Beach Toy",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/91TjfeT8DXL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DDL1FC2J",
+     "price": 13.99,
+     "rating": 4.3,
+     "reviews": 19122,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0F1HTGDTL",
+     "title": "XBOX Wireless Gaming Controller | Robot White | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, USB-C, Play across Console & PC & Cloud Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61rXcOKkrJL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0F1HTGDTL",
+     "price": 42.0,
+     "rating": 4.5,
+     "reviews": 2191,
+     "market": "US",
+     "category": "jeux-video",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0CW5DGVG6",
+     "title": "Teen Girl Gifts Trendy Stuff Galaxy Projector Night Light Projector, 18-Color Lava Lamp Christmas Gift for Men White Elephant Gifts Birthday Gifts for Women, 10 Brightness LED Lights for Bedroom Decor",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81QhhES61yL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CW5DGVG6",
+     "price": 29.99,
+     "rating": 4.4,
+     "reviews": 5208,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0G2D1R15Q",
+     "title": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51kY6VkfPeL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0G2D1R15Q",
+     "price": 39.99,
+     "rating": 4.3,
+     "reviews": 11869,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 4,
+     "best_rank": 3
+    },
+    {
+     "id": "B0H4WB5B3G",
+     "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/513bRyxn6ML._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0H4WB5B3G",
+     "price": 26.99,
+     "rating": 4.6,
+     "reviews": 22950,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B07TWBS42T",
+     "title": "Santa Cookie Elf Candy Snowman Card Game by Taco Cat Games, 2-8 Players, 7+ | Holiday-Themed Gameplay, Reindeer & Drummer Boy Action Cards, Great Stocking Stuffer, White Elephant or Gift Exchange Gift",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61XqLCh3CxL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07TWBS42T",
+     "price": 8.0,
+     "rating": 4.8,
+     "reviews": 4222,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B0FJ2989DS",
+     "title": "TOSY Magnet Fidget Spinner Mini - 8 Blocks, 100+ Shapes, 3-in-1 Transformable Fidget Toy, 2x2 Puzzle Cube & Infinity Cube, Christmas & Birthday STEM Gifts for Kids, Teens & Adults",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81268hAXnNL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FJ2989DS",
+     "price": 14.99,
+     "rating": 4.4,
+     "reviews": 6464,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 5,
+     "best_rank": 5
+    },
+    {
+     "id": "B0B52D7BBD",
+     "title": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green Tea Extract & Taurine, 0.5 Ounces Each Tube, 20 Tubes, Chicken Variety Box",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81y3JuXjxwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0B52D7BBD",
+     "price": 14.79,
+     "rating": 4.8,
+     "reviews": 14297,
+     "market": "US",
+     "category": "animaux",
+     "rank_now": 5,
+     "best_rank": 5
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "market": "US",
+   "title": "Indéboulonnables",
+   "intro": "N° 1 de leur catégorie chacun des 6 jours relevés.",
+   "items": [
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282894,
+     "market": "US",
+     "category": "high-tech",
+     "days": 6
+    },
+    {
+     "id": "B00NTCH52W",
+     "title": "Amazon Basics 20-Pack AA Alkaline Batteries, 1.5 Volt, 10-Year Leak-Free Shelf Life, for Everyday and Household Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81x9-Q9qLfL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00NTCH52W",
+     "price": 10.79,
+     "rating": 4.7,
+     "reviews": 969183,
+     "market": "US",
+     "category": "sante",
+     "days": 6
+    },
+    {
+     "id": "B002G9UDYG",
+     "title": "Carhartt Men's Iconic A18 Watch Cap Beanie",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81W5UTTEaYL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B002G9UDYG",
+     "price": 19.99,
+     "rating": 4.8,
+     "reviews": 177134,
+     "market": "US",
+     "category": "mode",
+     "days": 6
+    },
+    {
+     "id": "B09BBL8T4Z",
+     "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Free Body, Soft, Squeaks & Crinkles, No Mess, Perfect for Moderate Chewers, Toss and Fetch Play",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61af-JZOP2L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B09BBL8T4Z",
+     "price": 5.99,
+     "rating": 4.3,
+     "reviews": 91811,
+     "market": "US",
+     "category": "animaux",
+     "days": 6
+    },
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 282894,
+     "market": "US",
+     "category": "bricolage",
+     "days": 6
+    },
+    {
+     "id": "B081T7N948",
+     "title": "PULIDIKI Car Cleaning Gel Car Clean Putty, Universal Car Interior Cleaner | Cleaning Kit Supplies, Car Cleaner Slime, Auto Detail Tools Car Accessories, Christmas Stocking Stuffers Gifts for Men Women",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71WpCXsPbML._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B081T7N948",
+     "price": 6.99,
+     "rating": 4.1,
+     "reviews": 101620,
+     "market": "US",
+     "category": "auto",
+     "days": 6
+    },
+    {
+     "id": "B01FV0F8H8",
+     "title": "Amazon Basics Multipurpose Copy Printer Paper, 8.5 x 11 Inches, 20 lb, 92 Bright, White, 1 Ream (500 Sheets), Jam-Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71gOCTFCCwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01FV0F8H8",
+     "price": 6.97,
+     "rating": 4.8,
+     "reviews": 235146,
+     "market": "US",
+     "category": "bureau",
+     "days": 6
+    }
+   ]
+  },
+  {
+   "type": "shopify",
+   "market": "US",
+   "title": "Entrées dans les boutiques",
+   "intro": "Produits arrivés cette semaine dans le top 12 « meilleures ventes » des boutiques suivies.",
+   "items": [
+    {
+     "id": "kith.com/khla150218-906",
+     "title": "Kith for Coca-Cola® Enamel Magnet - Multi",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150218-906-Detail.jpg?v=1796075018",
+     "url": "https://kith.com/products/khla150218-906",
+     "price": 15.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 1,
+     "store": "Kith"
+    },
+    {
+     "id": "www.ugmonk.com/analog-starter-kit",
+     "title": "Analog Daily Focus Kit (Walnut)",
+     "image": "https://cdn.shopify.com/s/files/1/0167/4484/files/new-solo.jpg?v=1771626446",
+     "url": "https://www.ugmonk.com/products/analog-starter-kit",
+     "price": 69.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "bureau",
+     "rank_now": 1,
+     "store": "Ugmonk"
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "US",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "earthquake now",
+     "traffic": 50000,
+     "traffic_label": "50000+",
+     "day": "2026-12-19"
+    },
+    {
+     "title": "psg vs mamelodi sundowns",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-16"
+    },
+    {
+     "title": "lovb nebraska",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-16"
+    },
+    {
+     "title": "al-fayha vs al-nassr",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-16"
+    },
+    {
+     "title": "earthquake",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-19"
+    },
+    {
+     "title": "earthquake los angeles",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-19"
+    },
+    {
+     "title": "lax airport ground stop",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-19"
+    },
+    {
+     "title": "santa barbara half marathon illness",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-21"
+    },
+    {
+     "title": "was there an earthquake just now",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-19"
+    },
+    {
+     "title": "starship",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-20"
+    }
+   ]
+  }
+ ]
+}
