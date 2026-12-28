@@ -1,0 +1,973 @@
+{
+ "id": "2026-W53",
+ "title": "La semaine du 22 décembre au 28 décembre",
+ "published": "2026-12-28T14:29:38+00:00",
+ "period": {
+  "from": "2026-12-22",
+  "to": "2026-12-28",
+  "days": 7
+ },
+ "editorial": null,
+ "summary": "plus forte montée : +18 places en Mode · Legami occupe 7 des 10 premières places en Fournitures de bureau (FR)",
+ "sections": [
+  {
+   "type": "climbers",
+   "market": "FR",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 28 décembre comparé à celui du 22 décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B01K5NBVB8",
+     "title": "DIM Homme – Chaussettes Ecodim",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61CazS-s+8L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B01K5NBVB8",
+     "price": 9.08,
+     "rating": 4.4,
+     "reviews": 13212,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 5,
+     "rank_before": 23,
+     "change": 18
+    },
+    {
+     "id": "B0B462WJJY",
+     "title": "PURINA ONE - Bifensis Croquettes Chat Adulte Stérilisé - Sac de 7,5 kg | Nourriture Chat Adulte Saveur Poulet - Contrôle du Poids et Santé Urinaire - Enrichi en Probiotiques pour le Microbiome",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81Me7vh8DxL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0B462WJJY",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 1821,
+     "market": "FR",
+     "category": "animaux",
+     "rank_now": 9,
+     "rank_before": 27,
+     "change": 18
+    },
+    {
+     "id": "B09V885MH7",
+     "title": "MyVariations - Pack 3 Têtes de Brosse à Dents Sonique [Nylon Dupont]",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61pXfxQdIKL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B09V885MH7",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 2167,
+     "market": "FR",
+     "category": "sante",
+     "rank_now": 10,
+     "rank_before": 27,
+     "change": 17
+    },
+    {
+     "id": "B0BNQSYV3X",
+     "title": "Allume-feu Laine de Bois et Cire végétale 100% naturels pour cheminée poêle cuisinière Barbecue brasero et feu de Camps. 170 unités allumes-feu sans Odeur. Gros Calibre qualité Premium",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81yLfBQt1OL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0BNQSYV3X",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 991,
+     "market": "FR",
+     "category": "sport",
+     "rank_now": 11,
+     "rank_before": 27,
+     "change": 16
+    },
+    {
+     "id": "B0GD18MCV6",
+     "title": "Chargeur USB C 45W Prise USB C Chargeur Charge Rapide pour Samsung Galaxy S26 S25 Ultra S24 S23 S22 S21 FE A57 A56 A55 A54 A37 A36 A35 A25 A26 A17 A16 et 2M Câble, Embout Secteur Type C Adaptateur",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61aUiq6PFRL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0GD18MCV6",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 2757,
+     "market": "FR",
+     "category": "high-tech",
+     "rank_now": 12,
+     "rank_before": 28,
+     "change": 16
+    },
+    {
+     "id": "B0CMY7VF71",
+     "title": "Fitgriff® Sangle Cheville Musculation Poulie V3 (Rembourré)- Ankle Straps pour Sport, Kickback, Entraînement des Fessiers - Accessoires de Fitness",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81Rijiic9DL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CMY7VF71",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 3698,
+     "market": "FR",
+     "category": "sport",
+     "rank_now": 8,
+     "rank_before": 23,
+     "change": 15
+    },
+    {
+     "id": "B0DS1S2Z7L",
+     "title": "ivoler Pack de 4 Verre Trempé pour Nintendo Switch 2 Model 2025, avec Kit Installation Offert, installation en 30 secondes Film de Protection d’écran - 9H Glass - Anti Rayures - Sans Bulles",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71cEA2Ucd1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DS1S2Z7L",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 72210,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 2,
+     "rank_before": 15,
+     "change": 13
+    },
+    {
+     "id": "B0F3JT1NT8",
+     "title": "Pochette de transport et protection d’écran Nintendo Switch 2 | Contient des emplacements pour six cartes de jeu et deux dragonnes Joy-Con 2",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/713LuDMYBfL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0F3JT1NT8",
+     "price": 16.58,
+     "rating": 4.7,
+     "reviews": 2537,
+     "market": "FR",
+     "category": "jeux-video",
+     "rank_now": 9,
+     "rank_before": 22,
+     "change": 13
+    },
+    {
+     "id": "B0D1G7XF9X",
+     "title": "medicube Zero Pore Masque Argile Points Noirs Soin des Pores | Masque à l’argile AHA BHA PHA, Soin des pores, Points noirs, Effet frais, Séchage rapide 3 min, Soin coréen, 100 g",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61y7RlRpRjL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0D1G7XF9X",
+     "price": null,
+     "rating": 4.4,
+     "reviews": 10297,
+     "market": "FR",
+     "category": "beaute",
+     "rank_now": 16,
+     "rank_before": 29,
+     "change": 13
+    },
+    {
+     "id": "B0DCBXNSRS",
+     "title": "Paw Patrol - Pat Patrouille - Véhicule 15 Cm Et Figurine Ryder | Voiture Figurine À Collectionner - Jouet Fabriqué avec Plastique Recyclé - Voiture Enfant - Pat Patrouille Jouet - Dès 3 Ans",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71zmj5qXz0L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0DCBXNSRS",
+     "price": null,
+     "rating": 4.8,
+     "reviews": 6815,
+     "market": "FR",
+     "category": "jouets",
+     "rank_now": 16,
+     "rank_before": 29,
+     "change": 13
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "FR",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B0HS7XZR7R",
+     "title": "Legami - Trousse Kawaii Harry Potter 2 en 1 en silicone | Trousse Kawaii Harry Potter en silicone 2 en 1, pot à crayons de bureau, détails tridimensionnels",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61UhC8wiOwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7XZR7R",
+     "price": 12.46,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0HS7HSJ2K",
+     "title": "LEGAMI - Set de 3 stylos gel effaçables Harry Potter | 3 stylos gel effaçables Harry Potter, Harry, Hermione, Ron, encre noire, rouge, bleue",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61pdc-bjWtL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7HSJ2K",
+     "price": null,
+     "rating": 5.0,
+     "reviews": 1,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B0HS7TGD5R",
+     "title": "Legami Set de 2 stylos gel Lovely Friends Harry Potter, Voldemort et Nagini | 2 stylos gel non effaçables Lovely Friends Harry Potter, Voldemort, Nagini, encre bleue et noire",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61f1-4AjmlL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7TGD5R",
+     "price": 6.62,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 2,
+     "best_rank": 2
+    },
+    {
+     "id": "B0HS7NXHQD",
+     "title": "Legami - Stylo gel effaçable Harry Potter, Salle commune de Gryffondor | Stylo gel effaçable Harry Potter, encre noire thermosensible, rechargeable, pointe 0,7 mm",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61ztMntfYuL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7NXHQD",
+     "price": null,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0HDDL5CZY",
+     "title": "HP 305 Noir et Tricolore, pack de 2 cartouches d’encre authentiques | Compatible avec les imprimantes HP DeskJet séries 2700 et 4100, HP ENVY séries 6000 et 6400, jusqu’à 100 pages (6ZD17AE)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71z8S8grCJL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HDDL5CZY",
+     "price": null,
+     "rating": 4.5,
+     "reviews": 293,
+     "market": "FR",
+     "category": "informatique",
+     "rank_now": 4,
+     "best_rank": 3
+    },
+    {
+     "id": "B01N33PUXL",
+     "title": "Lindt - Cornet LINDOR - Assortiment de Chocolats au Lait, Noirs et Blancs - Cœur Fondant, 200g",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81jsZR7U8sL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B01N33PUXL",
+     "price": null,
+     "rating": 4.6,
+     "reviews": 776,
+     "market": "FR",
+     "category": "epicerie",
+     "rank_now": 12,
+     "best_rank": 3
+    },
+    {
+     "id": "B0HS7N67JW",
+     "title": "Legami - Stylo gel effaçable Harry Potter, Hedwige et château de Poudlard | Stylo gel effaçable Harry Potter, encre bleue thermosensible, rechargeable, pointe 0,7 mm",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/51qRuvc1fmL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7N67JW",
+     "price": null,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B07FKXZ6LR",
+     "title": "Skechers Summits Sneaker BasseHomme | Baskets, Bleu, Lacets élastiques, Mousse à mémoire de Forme, végétalien, Homme, Chaussures",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/81c0SMBp7NL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B07FKXZ6LR",
+     "price": 27.67,
+     "rating": 4.5,
+     "reviews": 24072,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 9,
+     "best_rank": 4
+    },
+    {
+     "id": "B0HS7SJ72W",
+     "title": "Legami - Set de 2 stylos à bille rétractables Free Hugs, Harry Potter | 2 stylos à bille rétractables Harry Potter, Lettre de Poudlard, Choixpeau magique, encres bleues",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61M8X2JODgL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7SJ72W",
+     "price": 6.62,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 5,
+     "best_rank": 5
+    },
+    {
+     "id": "B0HS7YBGYD",
+     "title": "Legami Set de 4 mini surligneurs Harry Potter avec les maisons de Poudlard | 4 mini surligneurs Harry Potter, couleurs des maisons de Poudlard, détails avec les emblèmes",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61P42la8FrL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7YBGYD",
+     "price": null,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "bureau",
+     "rank_now": 6,
+     "best_rank": 6
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "market": "FR",
+   "title": "Indéboulonnables",
+   "intro": "N° 1 de leur catégorie chacun des 7 jours relevés.",
+   "items": [
+    {
+     "id": "B0CTCFWBQC",
+     "title": "by Amazon Litière agglomérante Ultra Blanche pour Chat, 10 L",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61KZL8zBzHL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CTCFWBQC",
+     "price": 7.49,
+     "rating": 4.2,
+     "reviews": 6076,
+     "market": "FR",
+     "category": "animaux",
+     "days": 7
+    },
+    {
+     "id": "B0CSDX8LR8",
+     "title": "SNOWGO - Jeu de 2 Chaussettes à Neige Textile - Taille XS à XXL - Homologué 16662-1 Europe - Compatibles véhicules 4x4, Électriques, camionnettes et véhicules Utilitaires <3,5T. (XL)",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/71SbJn8+27L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0CSDX8LR8",
+     "price": 21.37,
+     "rating": 4.5,
+     "reviews": 675,
+     "market": "FR",
+     "category": "auto",
+     "days": 7
+    }
+   ]
+  },
+  {
+   "type": "rush",
+   "market": "FR",
+   "title": "Ruées",
+   "intro": "Catégories dont au moins 5 des 10 premières places reviennent au même nom.",
+   "items": [
+    {
+     "id": "B0HS7HSJ2K",
+     "title": "LEGAMI - Set de 3 stylos gel effaçables Harry Potter | 3 stylos gel effaçables Harry Potter, Harry, Hermione, Ron, encre noire, rouge, bleue",
+     "image": "https://images-eu.ssl-images-amazon.com/images/I/61pdc-bjWtL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.fr/dp/B0HS7HSJ2K",
+     "price": null,
+     "rating": 5.0,
+     "reviews": 1,
+     "market": "FR",
+     "category": "bureau",
+     "brand": "legami",
+     "share": 7,
+     "of": 10
+    }
+   ]
+  },
+  {
+   "type": "shopify",
+   "market": "FR",
+   "title": "Entrées dans les boutiques",
+   "intro": "Produits arrivés cette semaine dans le top 12 « meilleures ventes » des boutiques suivies.",
+   "items": [
+    {
+     "id": "www.polene-paris.com/cyme-mini-textured-root",
+     "title": "Cyme Mini - Racine Grainé",
+     "image": "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-racine-grain.png?v=1726057722",
+     "url": "https://www.polene-paris.com/products/cyme-mini-textured-root",
+     "price": 390.0,
+     "rating": null,
+     "reviews": null,
+     "market": "FR",
+     "category": "mode",
+     "rank_now": 12,
+     "store": "Polène"
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "FR",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "yannick bru",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-28"
+    },
+    {
+     "title": "décembre",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-25"
+    },
+    {
+     "title": "orage",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "day": "2026-12-28"
+    },
+    {
+     "title": "poids lourd",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-22"
+    },
+    {
+     "title": "michel-édouard leclerc",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-22"
+    },
+    {
+     "title": "j.k. rowling",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-23"
+    },
+    {
+     "title": "frédéric vasseur",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-25"
+    },
+    {
+     "title": "pyrénées",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-28"
+    },
+    {
+     "title": "maxime saada",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-22"
+    },
+    {
+     "title": "stellantis",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "type": "climbers",
+   "market": "US",
+   "title": "Les plus fortes montées",
+   "intro": "Rang du 28 décembre comparé à celui du 22 décembre, dans la même catégorie.",
+   "items": [
+    {
+     "id": "B09541P9WH",
+     "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61oqFXQSJIL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B09541P9WH",
+     "price": 2.57,
+     "rating": 4.7,
+     "reviews": 86875,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 8,
+     "rank_before": 30,
+     "change": 22
+    },
+    {
+     "id": "B0DP7GYWF7",
+     "title": "EMBALLAX Shipping Bags (30 Pack) with Label Pouch - 8x12, 10x14 & 12x16 - Poly Mailers for Clothes, Self-Seal Plastic Mailing Envelopes - Tear & Water-Resistant Packaging Bags for Clothing, Not Padded",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71cLhAJfEFL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DP7GYWF7",
+     "price": 9.99,
+     "rating": 4.8,
+     "reviews": 4713,
+     "market": "US",
+     "category": "bureau",
+     "rank_now": 8,
+     "rank_before": 30,
+     "change": 22
+    },
+    {
+     "id": "B0FB8QB54F",
+     "title": "Anker 100W Max USB C Charger, 3-Port GaN Phone Charger with Smart Display | Ultra-Compact Fast Laptop Charger with Touch Control for iPhone 18 Pro/17,iPad,MacBook Pro/Air(Include Cable,Non-Battery)",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61lhzmFf8CL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FB8QB54F",
+     "price": 45.99,
+     "rating": 4.8,
+     "reviews": 1829,
+     "market": "US",
+     "category": "informatique",
+     "rank_now": 4,
+     "rank_before": 23,
+     "change": 19
+    },
+    {
+     "id": "B0D8F9WJ1J",
+     "title": "OEAK Womens Jelly Bras Wireless Deep V Bralette Comfy Push Up Tshirt Bras | Comfortable,support and lift,no underwire,bralettes,plunge,full coverage,invisible,balconette,minimizer,no show,soft",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71T9bG0qJAL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0D8F9WJ1J",
+     "price": 19.99,
+     "rating": 4.0,
+     "reviews": 15226,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 11,
+     "rank_before": 30,
+     "change": 19
+    },
+    {
+     "id": "B01MU7973W",
+     "title": "Brita Elite Replacement Water Filter, Pitchers and Dispensers, 2 Pack | WQA and NSF/ANSI Certified, Reduces 99% Lead & Microplastics, Compatible with all Brita Systems, Eliminates Chlorine Taste",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71+OP0yDXFL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01MU7973W",
+     "price": 28.42,
+     "rating": 4.6,
+     "reviews": 57063,
+     "market": "US",
+     "category": "bricolage",
+     "rank_now": 11,
+     "rank_before": 29,
+     "change": 18
+    },
+    {
+     "id": "B0G1VBDXYF",
+     "title": "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium | Color Matching, Adapts to Your Skin Tone, Lightweight, Hydrating Hyaluronic Acid & Peptides, Natural Matte Finish",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61KpkNA1vKL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0G1VBDXYF",
+     "price": 29.75,
+     "rating": 4.0,
+     "reviews": 15561,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 12,
+     "rank_before": 29,
+     "change": 17
+    },
+    {
+     "id": "B0FG298Z4H",
+     "title": "YEOREO Livody Workout Leggings Womens Straight Legging Eddiy Gym Yoga Pants | 29\"/31.5\"/33\"/35\"/37\",No Front Seam,High Waist,Buttery,Booty Lifting,Wide Leg",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51ALuls6oZL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FG298Z4H",
+     "price": 29.99,
+     "rating": 4.2,
+     "reviews": 4916,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 8,
+     "rank_before": 24,
+     "change": 16
+    },
+    {
+     "id": "B06X9NQ8GX",
+     "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Units, Weighs up to 11 Pounds, Batteries Included, Black and Stainless Steel",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71FjYGjLthL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B06X9NQ8GX",
+     "price": 8.6,
+     "rating": 4.7,
+     "reviews": 121596,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 11,
+     "rank_before": 27,
+     "change": 16
+    },
+    {
+     "id": "B0FPQ8KGWH",
+     "title": "2PCS Cabin Air Filter with Activated Carbon for Tesla Model 3 (2017-2026), Model Y (2020-2026), OE# 1107681-00-A, CF12774, XC11952C, CF774",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81KXOPIfeEL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0FPQ8KGWH",
+     "price": 15.99,
+     "rating": 4.7,
+     "reviews": 11734,
+     "market": "US",
+     "category": "auto",
+     "rank_now": 14,
+     "rank_before": 30,
+     "change": 16
+    },
+    {
+     "id": "B08H3JPH74",
+     "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Buildable Mascara Formula, Up to 24HR Wear",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71Q+MCFRkTL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B08H3JPH74",
+     "price": 10.82,
+     "rating": 4.5,
+     "reviews": 194961,
+     "market": "US",
+     "category": "beaute",
+     "rank_now": 9,
+     "rank_before": 24,
+     "change": 15
+    }
+   ]
+  },
+  {
+   "type": "newcomers",
+   "market": "US",
+   "title": "Nouveaux venus",
+   "intro": "Absents de tous nos relevés précédents, ils sont dans le top 30 ce matin.",
+   "items": [
+    {
+     "id": "B01M35MVDE",
+     "title": "Pampers Swaddlers Diapers, Size 6 (23-44 lbs), 108 Count, Fragrance Free, Hypoallergenic, Absorbent, Pediatrician Recommended, Skin Safe (Packaging May Vary)",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71zUkS9n+XL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01M35MVDE",
+     "price": 49.77,
+     "rating": 4.8,
+     "reviews": 131200,
+     "market": "US",
+     "category": "bebe",
+     "rank_now": 1,
+     "best_rank": 1
+    },
+    {
+     "id": "B07C438TMN",
+     "title": "$25 PlayStation Store Gift Card [Digital Code]",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/51hUzkHpoEL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07C438TMN",
+     "price": 25.0,
+     "rating": 4.6,
+     "reviews": 281613,
+     "market": "US",
+     "category": "jeux-video",
+     "rank_now": 2,
+     "best_rank": 2
+    },
+    {
+     "id": "B00F4CFAV8",
+     "title": "$50 XBOX Gift Card [Digital Code]",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61lUZraIjyL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00F4CFAV8",
+     "price": 50.0,
+     "rating": 4.6,
+     "reviews": 193924,
+     "market": "US",
+     "category": "jeux-video",
+     "rank_now": 3,
+     "best_rank": 3
+    },
+    {
+     "id": "B0DF49ML4P",
+     "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 20 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holder Friendly | Reusable Coffee Cup | Hot & Cold Triple-Wall Insulation",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31hrFPtXRaL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DF49ML4P",
+     "price": 29.98,
+     "rating": 4.6,
+     "reviews": 17901,
+     "market": "US",
+     "category": "cuisine-maison",
+     "rank_now": 4,
+     "best_rank": 4
+    },
+    {
+     "id": "B0H4WRRP5H",
+     "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Freshly Pick'd | Ceramic-lined, triple wall vacuum insulated, leak-resistant flip straw, soft-touch swivel handle, BPA-free, dishwasher safe",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/617wjG9dR1L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0H4WRRP5H",
+     "price": 23.99,
+     "rating": 4.6,
+     "reviews": 7968,
+     "market": "US",
+     "category": "sport",
+     "rank_now": 5,
+     "best_rank": 5
+    },
+    {
+     "id": "B0CTD3M2HD",
+     "title": "Kleenex Ultra Soft Facial Tissues, 8 Flat Boxes, 180 Tissues per Box | 3-Ply, Silky Soft Tissues, Hypoallergenic, Helps Prevent Skin Irritation",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71WgqR4o+QL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CTD3M2HD",
+     "price": 16.42,
+     "rating": 4.8,
+     "reviews": 132618,
+     "market": "US",
+     "category": "sante",
+     "rank_now": 6,
+     "best_rank": 5
+    },
+    {
+     "id": "B003I64OT6",
+     "title": "LCR® Left Center Right™ Dice Game - Blue Tin",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/815aZrGuq7L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B003I64OT6",
+     "price": 8.97,
+     "rating": 4.8,
+     "reviews": 57747,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 7,
+     "best_rank": 5
+    },
+    {
+     "id": "B08FL61CKL",
+     "title": "Shashibo DODECA Magnetic Puzzle Cube, Stress Relief Fidget Toy | 100+ Possible Shapes, Sensory Fidget Toy for Adults & Kids, Fun Shape Shifting Puzzle Box for All Ages",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71lxvgg9uOL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B08FL61CKL",
+     "price": 16.49,
+     "rating": 4.6,
+     "reviews": 87862,
+     "market": "US",
+     "category": "jouets",
+     "rank_now": 10,
+     "best_rank": 7
+    },
+    {
+     "id": "B0DLZMH2WF",
+     "title": "Huggies Little Snugglers Hypoallergenic Baby Diapers, Size 2, 186 Count | Blowout Protection, Up to 100% Leakproof Protection, Luxury Softness, FastAbsorb System, Hypoallergenic, Fragrance Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81Mctub5ITL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0DLZMH2WF",
+     "price": 44.19,
+     "rating": 4.8,
+     "reviews": 104373,
+     "market": "US",
+     "category": "bebe",
+     "rank_now": 8,
+     "best_rank": 8
+    },
+    {
+     "id": "B0CWKT757D",
+     "title": "Stove Gap Covers Stainless Steel, 2 Pack Stove Gap Filler Easy Retractable Length 13.8\" to 27.5\", Width 0.79\" Stove Gap Guards Range Trim Kit, Heat Resistant Guard Between Stove Top & Counter",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61vuw2jMe-L._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CWKT757D",
+     "price": 19.99,
+     "rating": 4.4,
+     "reviews": 3001,
+     "market": "US",
+     "category": "electromenager",
+     "rank_now": 9,
+     "best_rank": 9
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "market": "US",
+   "title": "Indéboulonnables",
+   "intro": "N° 1 de leur catégorie chacun des 7 jours relevés.",
+   "items": [
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 283067,
+     "market": "US",
+     "category": "high-tech",
+     "days": 7
+    },
+    {
+     "id": "B0CP9Z56SW",
+     "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/41ryNvEnNCL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0CP9Z56SW",
+     "price": null,
+     "rating": 4.7,
+     "reviews": 211873,
+     "market": "US",
+     "category": "cuisine-maison",
+     "days": 7
+    },
+    {
+     "id": "B0882ZJ48W",
+     "title": "GE XWFE™ Refrigerator Water Filter, Genuine Filter, Guaranteed Fit, 1-pack | Reduces 70+ Impurities including Lead, Microplastics, & PFOA/PFOS, Certified to NSF/ANSI Standards 42, 53, 372, 401",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71Z4DYovOvL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0882ZJ48W",
+     "price": 49.98,
+     "rating": 4.5,
+     "reviews": 44187,
+     "market": "US",
+     "category": "electromenager",
+     "days": 7
+    },
+    {
+     "id": "B00NTCH52W",
+     "title": "Amazon Basics 20-Pack AA Alkaline Batteries, 1.5 Volt, 10-Year Leak-Free Shelf Life, for Everyday and Household Devices",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81x9-Q9qLfL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B00NTCH52W",
+     "price": 9.4,
+     "rating": 4.7,
+     "reviews": 971239,
+     "market": "US",
+     "category": "sante",
+     "days": 7
+    },
+    {
+     "id": "B07RZ74VLR",
+     "title": "Roblox Digital Gift Card - 1,000 Robux [Includes Exclusive Virtual Item] [Digital Code]",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/61s70-2HoBL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B07RZ74VLR",
+     "price": 10.0,
+     "rating": 4.5,
+     "reviews": 85727,
+     "market": "US",
+     "category": "jeux-video",
+     "days": 7
+    },
+    {
+     "id": "B08JHCVHTY",
+     "title": "blink plus plan with monthly auto-renewal",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+     "url": "https://www.amazon.com/dp/B08JHCVHTY",
+     "price": 11.99,
+     "rating": 4.4,
+     "reviews": 283067,
+     "market": "US",
+     "category": "bricolage",
+     "days": 7
+    },
+    {
+     "id": "B0C3FTCYZL",
+     "title": "Zevo Flying Insect Trap Refill Cartridges for Fruit Flies & Gnats, 4 Count | Fits Zevo MAX & Zevo Flying Insect Trap, Catches House Flies, Gnats & Fruit Flies 24/7, No Added Fragrance or Dyes",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/81y0bKS8ZzL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B0C3FTCYZL",
+     "price": 14.97,
+     "rating": 4.8,
+     "reviews": 39908,
+     "market": "US",
+     "category": "jardin",
+     "days": 7
+    },
+    {
+     "id": "B01FV0F8H8",
+     "title": "Amazon Basics Multipurpose Copy Printer Paper, 8.5 x 11 Inches, 20 lb, 92 Bright, White, 1 Ream (500 Sheets), Jam-Free",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/71gOCTFCCwL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01FV0F8H8",
+     "price": 6.97,
+     "rating": 4.8,
+     "reviews": 235778,
+     "market": "US",
+     "category": "bureau",
+     "days": 7
+    },
+    {
+     "id": "B01N05APQY",
+     "title": "Nespresso Vertuo Coffee Pods, 30 Count, 7.8 oz | Capsules, Variety Pack, Medium and Dark Roast",
+     "image": "https://images-na.ssl-images-amazon.com/images/I/715720Nw5fL._AC_UL300_SR300,200_.jpg",
+     "url": "https://www.amazon.com/dp/B01N05APQY",
+     "price": 42.0,
+     "rating": 4.8,
+     "reviews": 68652,
+     "market": "US",
+     "category": "epicerie",
+     "days": 7
+    }
+   ]
+  },
+  {
+   "type": "shopify",
+   "market": "US",
+   "title": "Entrées dans les boutiques",
+   "intro": "Produits arrivés cette semaine dans le top 12 « meilleures ventes » des boutiques suivies.",
+   "items": [
+    {
+     "id": "kith.com/khmsh0004-209",
+     "title": "Kithmas Shearling Slippers - Loft",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMSH0004-209-Detail_3b0460dc-0f99-451e-a0c2-47ff18003916.jpg?v=1796241976",
+     "url": "https://kith.com/products/khmsh0004-209",
+     "price": 95.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 5,
+     "store": "Kith"
+    },
+    {
+     "id": "kith.com/khmsh0004-211",
+     "title": "Kithmas Shearling Slippers - Kindling",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMSH0004-211-Detail.jpg?v=1797445676",
+     "url": "https://kith.com/products/khmsh0004-211",
+     "price": 95.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 6,
+     "store": "Kith"
+    },
+    {
+     "id": "kith.com/khmsh0004-620",
+     "title": "Kithmas Shearling Slippers - Allure",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMSH0004-620-Detail.jpg?v=1797445676",
+     "url": "https://kith.com/products/khmsh0004-620",
+     "price": 95.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 7,
+     "store": "Kith"
+    },
+    {
+     "id": "kith.com/khmsh0004-413",
+     "title": "Kithmas Shearling Slippers - Nocturnal",
+     "image": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMSH0004-413-Detail_d1fcafd1-4d9f-42c2-859f-c328ba6ed152.jpg?v=1797445715",
+     "url": "https://kith.com/products/khmsh0004-413",
+     "price": 95.0,
+     "rating": null,
+     "reviews": null,
+     "market": "US",
+     "category": "mode",
+     "rank_now": 8,
+     "store": "Kith"
+    }
+   ]
+  },
+  {
+   "type": "buzz",
+   "market": "US",
+   "title": "Ce que les gens ont cherché",
+   "intro": "Recherches Google qui ont explosé cette semaine (toutes recherches, pas seulement des produits).",
+   "items": [
+    {
+     "title": "weather",
+     "traffic": 200000,
+     "traffic_label": "200000+",
+     "day": "2026-12-22"
+    },
+    {
+     "title": "clima",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "day": "2026-12-22"
+    },
+    {
+     "title": "wnba",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "day": "2026-12-27"
+    },
+    {
+     "title": "eric winter the rookie",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-23"
+    },
+    {
+     "title": "fidelity data breach cyberattack",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-24"
+    },
+    {
+     "title": "is stop and shop open on christmas",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-25"
+    },
+    {
+     "title": "delta flight status",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "day": "2026-12-25"
+    },
+    {
+     "title": "elizabeth hurley christmas photo",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "day": "2026-12-27"
+    },
+    {
+     "title": "mcentee",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "day": "2026-12-22"
+    },
+    {
+     "title": "roller coaster",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "day": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}
